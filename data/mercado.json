@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-01T03:17:51.441198+00:00",
+  "actualizado": "2026-12-01T07:34:17.575099+00:00",
   "macro": {
-    "dolar": 1033.6,
-    "uf": 41439.89,
-    "utm": 72440,
-    "cobre": 5.38
+    "dolar": 1035.0,
+    "uf": 41446.78,
+    "utm": 72802,
+    "cobre": 5.56
   },
   "acciones": {
     "AGUAS-A": {
@@ -369,6 +369,13 @@
     },
     {
       "fuente": "Cooperativa · Empresas",
+      "texto": "Anthropic retrasó su próximo modelo de IA para reforzar la seguridad y urgió más controles",
+      "link": "https://www.cooperativa.cl/noticias/tecnologia/industria/ia/anthropic-retraso-su-proximo-modelo-de-ia-para-reforzar-la-seguridad-y/2026-12-01/000733.html",
+      "fecha": "Tue, 01 Dec 2026",
+      "fechaISO": "2026-12-01T03:07:33+00:00"
+    },
+    {
+      "fuente": "Cooperativa · Empresas",
       "texto": "Antonio Walker quedó como único candidato para liderar la CPC tras retiro de su competidor",
       "link": "https://www.cooperativa.cl/noticias/economia/empresas/antonio-walker-quedo-como-unico-candidato-para-liderar-la-cpc-tras/2026-11-30/123828.html",
       "fecha": "Mon, 30 Nov 2026",
@@ -389,11 +396,11 @@
       "fechaISO": "2026-11-27T00:29:48+00:00"
     },
     {
-      "fuente": "Cooperativa · Empresas",
-      "texto": "Fiscalía Económica acusó a Apple por abuso de posición monopólica",
-      "link": "https://www.cooperativa.cl/noticias/economia/competitividad/libre-competencia/fiscalia-economica-acuso-a-apple-por-abuso-de-posicion-monopolica/2026-11-26/204622.html",
-      "fecha": "Thu, 26 Nov 2026",
-      "fechaISO": "2026-11-26T23:46:22+00:00"
+      "fuente": "Cooperativa · Economía",
+      "texto": "Anthropic retrasó su próximo modelo de IA para reforzar la seguridad y urgió más controles",
+      "link": "https://www.cooperativa.cl/noticias/tecnologia/industria/ia/anthropic-retraso-su-proximo-modelo-de-ia-para-reforzar-la-seguridad-y/2026-12-01/000733.html",
+      "fecha": "Tue, 01 Dec 2026",
+      "fechaISO": "2026-12-01T03:07:33+00:00"
     },
     {
       "fuente": "Cooperativa · Economía",
@@ -417,39 +424,32 @@
       "fechaISO": "2026-11-30T14:29:47+00:00"
     },
     {
-      "fuente": "Cooperativa · Economía",
-      "texto": "Octubre en rojo: cayeron la actividad del comercio y la producción industrial",
-      "link": "https://www.cooperativa.cl/noticias/economia/crecimiento/octubre-en-rojo-cayeron-la-actividad-del-comercio-y-la-produccion/2026-11-30/091310.html",
-      "fecha": "Mon, 30 Nov 2026",
-      "fechaISO": "2026-11-30T12:13:10+00:00"
-    },
-    {
       "fuente": "Diario Financiero",
-      "texto": "Antonio Walker se acerca a la presidencia de la CPC tras decisión de Richard von Appen de bajar candidatura",
-      "link": "http://www.df.cl/economia-y-politica/laboral-personas/richard-von-appen-baja-su-candidatura-a-la-presidencia-de-la-cpc-y-deja-a",
+      "texto": "Gobierno presenta indicaciones en MK4: mejora gobernanza del Fonavi y faculta a la CMF para intervenir AGF",
+      "link": "http://www.df.cl/mercados/banca-fintech/gobierno-presenta-indicaciones-en-mk4-mejora-gobernanza-del-fonavi-y",
       "fecha": "Tue, 01 Dec 2026",
-      "fechaISO": "2026-12-01T00:17:33+00:00"
+      "fechaISO": "2026-12-01T00:14:03+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Gobierno ordena sus filas y salva a Rabat de la acusación constitucional con votos decisivos del PDG",
-      "link": "http://www.df.cl/economia-y-politica/congreso/diputados-revisan-acusacion-constitucional-contra-ministro-de-justicia",
+      "texto": "Se redujo el empleo generado por la inversión pública durante el tercer trimestre",
+      "link": "http://www.df.cl/economia-y-politica/se-redujo-el-empleo-generado-por-la-inversion-publica-durante-el-tercer",
       "fecha": "Mon, 30 Nov 2026",
-      "fechaISO": "2026-11-30T23:51:02+00:00"
+      "fechaISO": "2026-11-30T23:29:38+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Comité de Ministros logra récord histórico de sesiones en un año y despejó inversiones por más de US$ 22 mil millones",
-      "link": "http://www.df.cl/empresas/medio-ambiente/comite-de-ministros-cierra-2026-con-un-record-historico-de-sesiones-en-un",
-      "fecha": "Tue, 01 Dec 2026",
-      "fechaISO": "2026-12-01T00:56:05+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "texto": "Octubre rojo: bajas en la minería y en manufactura anticipan una nueva caída de la actividad económica",
-      "link": "http://www.df.cl/economia-y-politica/macro/malas-cifras-de-industria-y-mineria-anticipan-una-nueva-caida-de-la",
+      "texto": "CNC votará reforma estatutaria para permitir que sus presidentes puedan optar a un tercer mandato",
+      "link": "http://www.df.cl/economia-y-politica/laboral-personas/cnc-votara-reforma-estatutaria-para-permitir-que-sus-presidentes-puedan",
       "fecha": "Mon, 30 Nov 2026",
-      "fechaISO": "2026-11-30T23:21:30+00:00"
+      "fechaISO": "2026-11-30T23:25:49+00:00"
+    },
+    {
+      "fuente": "Diario Financiero",
+      "texto": "La Casen llega a 37% de su meta en su primer mes de trabajo en terreno",
+      "link": "http://www.df.cl/economia-y-politica/pais/la-casen-llega-a-37-de-su-meta-en-su-primer-mes-de-trabajo-en-terreno",
+      "fecha": "Mon, 30 Nov 2026",
+      "fechaISO": "2026-11-30T23:23:56+00:00"
     }
   ]
 }
