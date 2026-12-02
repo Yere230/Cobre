@@ -1,159 +1,159 @@
 {
-  "actualizado": "2026-12-02T14:21:16.638644+00:00",
+  "actualizado": "2026-12-02T16:16:21.558930+00:00",
   "macro": {},
   "acciones": {
     "AGUAS-A": {
-      "precio": 334.68,
+      "precio": 336.0,
       "anterior": 318.4,
       "alto52": 400.0,
       "bajo52": 310.11
     },
     "CHILE": {
-      "precio": 192.79,
+      "precio": 191.75,
       "anterior": 189.21,
       "alto52": 200.7,
       "bajo52": 155.18
     },
     "BCI": {
-      "precio": 62200.0,
+      "precio": 61897.0,
       "anterior": 60500.0,
       "alto52": 68446.0,
       "bajo52": 52600.0
     },
     "ITAUCL": {
-      "precio": 23320.0,
+      "precio": 23450.0,
       "anterior": 22720.0,
       "alto52": 25887.0,
       "bajo52": 16610.0
     },
     "BSANTANDER": {
-      "precio": 80.06,
+      "precio": 79.71,
       "anterior": 80.1,
       "alto52": 84.4,
       "bajo52": 65.77
     },
     "CAP": {
-      "precio": 3690.0,
+      "precio": 3585.0,
       "anterior": 3140.0,
       "alto52": 8680.0,
       "bajo52": 2977.4
     },
     "CENCOSUD": {
-      "precio": 1746.9,
+      "precio": 1775.7,
       "anterior": 1610.0,
       "alto52": 3238.0,
       "bajo52": 1580.1
     },
     "CENCOMALLS": {
-      "precio": 2156.2,
+      "precio": 2160.0,
       "anterior": 2144.9,
       "alto52": 2799.9,
       "bajo52": 2050.0
     },
     "COLBUN": {
-      "precio": 155.5,
+      "precio": 156.0,
       "anterior": 152.0,
       "alto52": 156.51,
       "bajo52": 123.55
     },
     "CCU": {
-      "precio": 5113.4,
+      "precio": 5070.3,
       "anterior": 5070.0,
       "alto52": 6598.3,
       "bajo52": 4947.0
     },
     "VAPORES": {
-      "precio": 49.2,
+      "precio": 49.5,
       "anterior": 47.46,
       "alto52": 54.8,
       "bajo52": 42.0
     },
     "ANDINA-B": {
-      "precio": 4816.8,
+      "precio": 4807.1,
       "anterior": 4600.0,
       "alto52": 4969.0,
       "bajo52": 3834.3
     },
     "ENTEL": {
-      "precio": 5678.0,
+      "precio": 5700.0,
       "anterior": 5495.0,
       "alto52": 6300.0,
       "bajo52": 3300.0
     },
     "CMPC": {
-      "precio": 955.31,
+      "precio": 958.0,
       "anterior": 936.5,
       "alto52": 1501.1,
       "bajo52": 874.21
     },
     "COPEC": {
-      "precio": 6750.0,
+      "precio": 6770.0,
       "anterior": 6420.0,
       "alto52": 7949.0,
       "bajo52": 5702.1
     },
     "ENELAM": {
-      "precio": 80.5,
+      "precio": 80.88,
       "anterior": 78.67,
       "alto52": 93.39,
       "bajo52": 73.95
     },
     "ENELCHILE": {
-      "precio": 84.61,
+      "precio": 85.37,
       "anterior": 81.04,
       "alto52": 88.4,
       "bajo52": 67.67
     },
     "ECL": {
-      "precio": 2044.6,
+      "precio": 2059.9,
       "anterior": 1961.9,
       "alto52": 2098.9,
       "bajo52": 1290.0
     },
     "FALABELLA": {
-      "precio": 6713.4,
+      "precio": 6739.9,
       "anterior": 6620.0,
       "alto52": 6948.5,
       "bajo52": 5237.7
     },
     "IAM": {
-      "precio": 920.0,
+      "precio": 922.67,
       "anterior": 880.01,
       "alto52": 1150.0,
       "bajo52": 839.0
     },
     "ILC": {
-      "precio": 24915.0,
+      "precio": 24900.0,
       "anterior": 22700.0,
       "alto52": 26000.0,
       "bajo52": 16100.0
     },
     "LTM": {
-      "precio": 25.19,
+      "precio": 25.05,
       "anterior": 24.1,
       "alto52": 30.0,
       "bajo52": 20.51
     },
     "PARAUCO": {
-      "precio": 3710.0,
+      "precio": 3755.0,
       "anterior": 3510.0,
       "alto52": 4596.3,
       "bajo52": 2815.0
     },
     "MALLPLAZA": {
-      "precio": 3545.7,
+      "precio": 3571.0,
       "anterior": 3260.0,
       "alto52": 4700.0,
       "bajo52": 3010.0
     },
     "QUINENCO": {
-      "precio": 4656.9,
+      "precio": 4672.0,
       "anterior": 4600.0,
       "alto52": 4900.0,
       "bajo52": 3501.0
     },
     "RIPLEY": {
-      "precio": 432.01,
+      "precio": 431.99,
       "anterior": 422.03,
       "alto52": 472.99,
       "bajo52": 350.0
@@ -165,19 +165,19 @@
       "bajo52": 950.0
     },
     "SMU": {
-      "precio": 99.13,
+      "precio": 100.02,
       "anterior": 99.0,
       "alto52": 166.5,
       "bajo52": 94.69
     },
     "SQM-B": {
-      "precio": 49760.0,
+      "precio": 50450.0,
       "anterior": 49450.0,
       "alto52": 86900.0,
       "bajo52": 46527.0
     },
     "CONCHATORO": {
-      "precio": 880.8,
+      "precio": 878.0,
       "anterior": 868.0,
       "alto52": 1059.9,
       "bajo52": 815.0
@@ -195,9 +195,9 @@
       "bajo52": 23.29
     },
     "CAMANCHACA": {
-      "precio": 105.0,
+      "precio": 105.49,
       "anterior": 99.01,
-      "alto52": 105.0,
+      "alto52": 104.0,
       "bajo52": 66.99
     },
     "ENAEX": {
@@ -249,7 +249,7 @@
       "bajo52": 1404.2
     },
     "SONDA": {
-      "precio": 260.0,
+      "precio": 251.0,
       "anterior": 260.0,
       "alto52": 374.0,
       "bajo52": 250.0
@@ -267,7 +267,7 @@
       "bajo52": 1900.0
     },
     "WATTS": {
-      "precio": 595.5,
+      "precio": 605.82,
       "anterior": 566.27,
       "alto52": 820.0,
       "bajo52": 564.0
@@ -291,13 +291,13 @@
       "bajo52": 239.81
     },
     "INVERCAP": {
-      "precio": 1203.0,
+      "precio": 1185.0,
       "anterior": 1039.8,
       "alto52": 2278.8,
       "bajo52": 1018.8
     },
     "BICE": {
-      "precio": 435.0,
+      "precio": 436.7,
       "anterior": 423.47,
       "alto52": 450.0,
       "bajo52": 357.0
@@ -309,13 +309,13 @@
       "bajo52": 1214.0
     },
     "CFMITNIPSA": {
-      "precio": 4950.0,
+      "precio": 4949.0,
       "anterior": 4713.3,
       "alto52": 5588.4,
       "bajo52": 4672.4
     },
     "CFINRENTAS": {
-      "precio": 2135.8,
+      "precio": 2125.1,
       "anterior": 2183.56,
       "alto52": 2340.0,
       "bajo52": 1930.0
@@ -420,31 +420,31 @@
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "ENAP firma acuerdo con compañía de origen español para evaluar el abastecimiento energético de data centers en la Región de Magallanes",
-      "link": "http://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el",
+      "texto": "¿Fiebre del oro? Suiza aumenta sus compras de metales chilenos y desplaza a Países Bajos como principal destino de exportaciones",
+      "link": "http://www.df.cl/economia-y-politica/comercio-exterior/fiebre-del-oro-suiza-aumenta-sus-compras-de-metales-chilenos-y-desplaza-a",
       "fecha": "Wed, 02 Dec 2026",
-      "fechaISO": "2026-12-02T13:51:22+00:00"
+      "fechaISO": "2026-12-02T15:56:57+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Radiografía a la herencia de Warren Buffett: quién se quedará con su fortuna y qué pasará con Berkshire",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/radiografia-a-la-herencia-de-warren-buffett-quien-se-quedara-con-su",
+      "texto": "Dólar cae a rondar los $ 1.020 mientras el cobre sigue recuperando terreno con la vista puesta en focos de escasez",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-srrto",
       "fecha": "Wed, 02 Dec 2026",
-      "fechaISO": "2026-12-02T12:40:51+00:00"
+      "fechaISO": "2026-12-02T16:09:38+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Jensen Huang admite que los chips de Nvidia fueron introducidos de contrabando en China",
-      "link": "http://www.df.cl/empresas/telecom-tecnologia/jensen-huang-admite-que-los-chips-de-nvidia-fueron-introducidos-de",
+      "texto": "Coordinador eleva déficit potencial de suministro eléctrico en el sur y pone especial atención en Chiloé",
+      "link": "http://www.df.cl/empresas/energia/coordinador-eleva-deficit-potencial-de-suministro-electrico-en-el-sur-y",
       "fecha": "Wed, 02 Dec 2026",
-      "fechaISO": "2026-12-02T12:30:57+00:00"
+      "fechaISO": "2026-12-02T15:10:34+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Española Inditex, matriz de Zara, supera pronósticos y alcanza el trimestre con más ganancias de su historia",
-      "link": "http://www.df.cl/empresas/retail/espanola-inditex-matriz-de-zara-supera-pronosticos-y-alcanza-el-trimestre",
+      "texto": "Bolsa chilena vuelve a caer mientras Wall Street opera mixto con miras a los datos de empleo que se publicarán este viernes",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-rg99l",
       "fecha": "Wed, 02 Dec 2026",
-      "fechaISO": "2026-12-02T12:00:38+00:00"
+      "fechaISO": "2026-12-02T15:51:04+00:00"
     }
   ]
 }
