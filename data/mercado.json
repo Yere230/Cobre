@@ -1,195 +1,195 @@
 {
-  "actualizado": "2026-12-03T15:21:45.721298+00:00",
+  "actualizado": "2026-12-03T18:41:20.697476+00:00",
   "macro": {},
   "acciones": {
     "AGUAS-A": {
-      "precio": 335.91,
+      "precio": 337.26,
       "anterior": 321.99,
       "alto52": 400.0,
       "bajo52": 310.11
     },
     "CHILE": {
-      "precio": 190.6,
+      "precio": 191.51,
       "anterior": 190.6,
       "alto52": 200.7,
       "bajo52": 155.18
     },
     "BCI": {
-      "precio": 61000.0,
+      "precio": 62770.0,
       "anterior": 61350.0,
       "alto52": 68446.0,
       "bajo52": 52600.0
     },
     "ITAUCL": {
-      "precio": 22782.0,
+      "precio": 23516.0,
       "anterior": 22940.0,
       "alto52": 25887.0,
       "bajo52": 16610.0
     },
     "BSANTANDER": {
-      "precio": 78.31,
+      "precio": 79.78,
       "anterior": 82.5,
       "alto52": 84.4,
       "bajo52": 65.77
     },
     "CAP": {
-      "precio": 3498.0,
+      "precio": 3566.6,
       "anterior": 3292.4,
       "alto52": 8680.0,
       "bajo52": 2977.4
     },
     "CENCOSUD": {
-      "precio": 1691.0,
+      "precio": 1743.9,
       "anterior": 1625.1,
       "alto52": 3238.0,
       "bajo52": 1580.1
     },
     "CENCOMALLS": {
-      "precio": 2146.0,
+      "precio": 2184.2,
       "anterior": 2177.9,
       "alto52": 2799.9,
       "bajo52": 2050.0
     },
     "COLBUN": {
-      "precio": 158.51,
+      "precio": 158.96,
       "anterior": 154.4,
       "alto52": 159.36,
       "bajo52": 123.55
     },
     "CCU": {
-      "precio": 5092.6,
+      "precio": 5134.3,
       "anterior": 5098.0,
       "alto52": 6598.3,
       "bajo52": 4947.0
     },
     "VAPORES": {
-      "precio": 50.22,
+      "precio": 50.11,
       "anterior": 47.3,
       "alto52": 54.8,
       "bajo52": 42.0
     },
     "ANDINA-B": {
-      "precio": 4851.5,
+      "precio": 4975.5,
       "anterior": 4610.1,
-      "alto52": 4969.0,
+      "alto52": 4990.4,
       "bajo52": 3834.3
     },
     "ENTEL": {
-      "precio": 5763.6,
+      "precio": 5875.4,
       "anterior": 5505.2,
       "alto52": 6300.0,
       "bajo52": 3300.0
     },
     "CMPC": {
-      "precio": 950.28,
+      "precio": 958.15,
       "anterior": 934.1,
       "alto52": 1501.1,
       "bajo52": 874.21
     },
     "COPEC": {
-      "precio": 6718.6,
+      "precio": 6738.7,
       "anterior": 6450.0,
       "alto52": 7949.0,
       "bajo52": 5702.1
     },
     "ENELAM": {
-      "precio": 81.5,
+      "precio": 82.17,
       "anterior": 78.9,
       "alto52": 93.39,
       "bajo52": 73.95
     },
     "ENELCHILE": {
-      "precio": 85.11,
+      "precio": 86.26,
       "anterior": 82.6,
       "alto52": 88.4,
       "bajo52": 67.67
     },
     "ECL": {
-      "precio": 2077.0,
+      "precio": 2070.0,
       "anterior": 1986.0,
       "alto52": 2098.9,
       "bajo52": 1290.0
     },
     "FALABELLA": {
-      "precio": 6737.8,
+      "precio": 6832.7,
       "anterior": 6725.0,
       "alto52": 6948.5,
       "bajo52": 5237.7
     },
     "IAM": {
-      "precio": 915.0,
+      "precio": 919.95,
       "anterior": 895.98,
       "alto52": 1150.0,
       "bajo52": 839.0
     },
     "ILC": {
-      "precio": 24806.0,
+      "precio": 25487.0,
       "anterior": 23200.0,
       "alto52": 26000.0,
       "bajo52": 16100.0
     },
     "LTM": {
-      "precio": 25.14,
+      "precio": 25.32,
       "anterior": 24.34,
       "alto52": 30.0,
       "bajo52": 20.51
     },
     "PARAUCO": {
-      "precio": 3744.8,
+      "precio": 3868.7,
       "anterior": 3542.0,
       "alto52": 4596.3,
       "bajo52": 2815.0
     },
     "MALLPLAZA": {
-      "precio": 3586.4,
+      "precio": 3691.3,
       "anterior": 3305.0,
       "alto52": 4700.0,
       "bajo52": 3010.0
     },
     "QUINENCO": {
-      "precio": 4664.0,
+      "precio": 4673.0,
       "anterior": 4480.0,
       "alto52": 4900.0,
       "bajo52": 3501.0
     },
     "RIPLEY": {
-      "precio": 431.98,
+      "precio": 434.56,
       "anterior": 425.01,
       "alto52": 472.99,
       "bajo52": 350.0
     },
     "SALFACORP": {
-      "precio": 1130.0,
+      "precio": 1165.0,
       "anterior": 1085.1,
       "alto52": 1499.9,
       "bajo52": 950.0
     },
     "SMU": {
-      "precio": 100.3,
+      "precio": 102.59,
       "anterior": 99.0,
       "alto52": 166.5,
       "bajo52": 94.69
     },
     "SQM-B": {
-      "precio": 50246.0,
+      "precio": 50037.0,
       "anterior": 50300.0,
       "alto52": 86900.0,
       "bajo52": 46527.0
     },
     "CONCHATORO": {
-      "precio": 879.26,
+      "precio": 886.65,
       "anterior": 870.0,
       "alto52": 1059.9,
       "bajo52": 815.0
     },
     "ANTARCHILE": {
-      "precio": 7546.0,
+      "precio": 7583.3,
       "anterior": 7205.0,
       "alto52": 9000.0,
       "bajo52": 6948.1
     },
     "ALMENDRAL": {
-      "precio": 41.46,
+      "precio": 42.1,
       "anterior": 37.62,
       "alto52": 42.9,
       "bajo52": 23.29
@@ -201,13 +201,13 @@
       "bajo52": 66.99
     },
     "ENAEX": {
-      "precio": 25900.0,
+      "precio": 26000.0,
       "anterior": 26000.0,
       "alto52": 26053.0,
       "bajo52": 22452.0
     },
     "FORUS": {
-      "precio": 1486.9,
+      "precio": 1488.0,
       "anterior": 1485.0,
       "alto52": 2510.0,
       "bajo52": 1474.7
@@ -219,7 +219,7 @@
       "bajo52": 105.13
     },
     "INGEVEC": {
-      "precio": 223.04,
+      "precio": 226.37,
       "anterior": 204.48,
       "alto52": 227.0,
       "bajo52": 142.5
@@ -249,13 +249,13 @@
       "bajo52": 1404.2
     },
     "SONDA": {
-      "precio": 252.11,
+      "precio": 258.0,
       "anterior": 252.01,
       "alto52": 374.0,
       "bajo52": 250.0
     },
     "EMBONOR-B": {
-      "precio": 1738.0,
+      "precio": 1760.0,
       "anterior": 1650.1,
       "alto52": 2050.0,
       "bajo52": 1405.0
@@ -267,7 +267,7 @@
       "bajo52": 1900.0
     },
     "WATTS": {
-      "precio": 600.0,
+      "precio": 605.81,
       "anterior": 580.0,
       "alto52": 820.0,
       "bajo52": 564.0
@@ -279,7 +279,7 @@
       "bajo52": 513.1
     },
     "MANQUEHUE": {
-      "precio": 86.15,
+      "precio": 87.21,
       "anterior": 82.91,
       "alto52": 134.6,
       "bajo52": 82.84
@@ -291,13 +291,13 @@
       "bajo52": 239.81
     },
     "INVERCAP": {
-      "precio": 1169.1,
+      "precio": 1173.4,
       "anterior": 1049.6,
       "alto52": 2278.8,
       "bajo52": 1018.8
     },
     "BICE": {
-      "precio": 437.0,
+      "precio": 440.0,
       "anterior": 427.04,
       "alto52": 450.0,
       "bajo52": 357.2
@@ -309,19 +309,19 @@
       "bajo52": 1214.0
     },
     "CFMITNIPSA": {
-      "precio": 4915.6,
+      "precio": 4968.9,
       "anterior": 4713.3,
       "alto52": 5588.4,
       "bajo52": 4672.4
     },
     "CFINRENTAS": {
-      "precio": 2108.4,
+      "precio": 2118.0,
       "anterior": 2183.56,
       "alto52": 2340.0,
       "bajo52": 1930.0
     },
     "CFIBTGRCA": {
-      "precio": 21473.0,
+      "precio": 21178.0,
       "anterior": 20600.0,
       "alto52": 27090.0,
       "bajo52": 20400.0
@@ -392,6 +392,13 @@
     },
     {
       "fuente": "Cooperativa · Economía",
+      "texto": "Ideas Republicanas estima \"pueril\" la propuesta PC-FA de un IFE para cesantes",
+      "link": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/ideas-republicanas-estima-pueril-la-propuesta-pc-fa-de-un-ife-para/2026-12-03/123539.html",
+      "fecha": "Thu, 03 Dec 2026",
+      "fechaISO": "2026-12-03T15:35:39+00:00"
+    },
+    {
+      "fuente": "Cooperativa · Economía",
       "texto": "Foro Económico Mundial: IA creará millones de empleos, pero dejará atrás al 14% de los trabajadores",
       "link": "https://www.cooperativa.cl/noticias/tecnologia/industria/ia/foro-economico-mundial-ia-creara-millones-de-empleos-pero-dejara-atras/2026-12-03/114705.html",
       "fecha": "Thu, 03 Dec 2026",
@@ -412,39 +419,32 @@
       "fechaISO": "2026-12-02T22:02:30+00:00"
     },
     {
-      "fuente": "Cooperativa · Economía",
-      "texto": "ENAP: Precios de las gasolinas caen este jueves y el del diésel no varía",
-      "link": "https://www.cooperativa.cl/noticias/pais/consumidores/combustibles/enap-precios-de-las-gasolinas-caen-este-jueves-y-el-del-diesel-no-varia/2026-12-02/174909.html",
-      "fecha": "Wed, 02 Dec 2026",
-      "fechaISO": "2026-12-02T20:49:09+00:00"
+      "fuente": "Diario Financiero",
+      "texto": "Estas son las últimas carteras recomendadas de 2026 para invertir en acciones chilenas, informan las corredoras de bolsa",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/estas-son-las-ultimas-carteras-recomendadas-de-2026-para-invertir-en",
+      "fecha": "Thu, 03 Dec 2026",
+      "fechaISO": "2026-12-03T18:33:37+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Bolsa chilena sube mientras Wall Street abre a la baja en medio de las preocupaciones sobre el potencial disruptivo de la IA",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-xlama",
+      "texto": "Dólar sube a niveles de $ 1.030 al inicio de la tarde tras un sólido indicador de servicios en EEUU y temores globales de ciberseguridad",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe",
       "fecha": "Thu, 03 Dec 2026",
-      "fechaISO": "2026-12-03T15:08:25+00:00"
+      "fechaISO": "2026-12-03T16:29:18+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Escala el conflicto por herencia: Pamela Hites se querella contra su hermano Marcos y dos abogados por prevaricación",
-      "link": "http://www.df.cl/empresas/retail/escala-el-conflicto-por-herencia-pamela-hites-se-querella-contra-su",
+      "texto": "Comisión de Evaluación Ambiental da luz verde a Barrick para completar el cierre definitivo del proyecto Pascua Lama",
+      "link": "http://www.df.cl/empresas/mineria/comision-de-evaluacion-ambiental-da-luz-verde-a-barrick-para-completar-el",
       "fecha": "Thu, 03 Dec 2026",
-      "fechaISO": "2026-12-03T14:11:03+00:00"
+      "fechaISO": "2026-12-03T15:58:27+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Ley de Reconstrucción: más de 92 mil adultos mayores ya se han inscrito para acceder a la exención de contribuciones por su vivienda principal",
-      "link": "http://www.df.cl/economia-y-politica/df-tax/ley-de-reconstruccion-mas-de-92-mil-adultos-mayores-ya-se-han-inscrito",
+      "texto": "Aldo Cassinelli y la Encuesta CEP: \"El costo que está pagando el Presidente se debe a que ha asumido personalmente los errores y las fallas de su equipo\"",
+      "link": "http://www.df.cl/economia-y-politica/politica/aldo-cassinelli-y-la-encuesta-cep-el-costo-que-esta-pagando-el-presidente",
       "fecha": "Thu, 03 Dec 2026",
-      "fechaISO": "2026-12-03T14:05:24+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "texto": "Tras cerrar la compra de Empresas Banmédica, Patria mueve la grúa y debuta en el directorio de Help Seguros",
-      "link": "http://www.df.cl/empresas/salud/tras-cerrar-la-compra-de-empresas-banmedica-patria-mueve-la-grua-y-debuta",
-      "fecha": "Thu, 03 Dec 2026",
-      "fechaISO": "2026-12-03T12:23:26+00:00"
+      "fechaISO": "2026-12-03T16:03:03+00:00"
     }
   ]
 }
