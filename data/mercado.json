@@ -1,6 +1,11 @@
 {
-  "actualizado": "2026-12-04T21:15:15.075376+00:00",
-  "macro": {},
+  "actualizado": "2026-12-04T23:42:37.140702+00:00",
+  "macro": {
+    "dolar": 1026.1,
+    "uf": 41467.45,
+    "utm": 72802,
+    "cobre": 5.59
+  },
   "acciones": {
     "AGUAS-A": {
       "precio": 332.0,
@@ -392,6 +397,20 @@
     },
     {
       "fuente": "Cooperativa · Economía",
+      "texto": "Rector Duoc UC: Dolorosamente, tenemos que reducir el presupuesto en 8% el próximo año",
+      "link": "https://www.cooperativa.cl/noticias/pais/educacion/rector-duoc-uc-dolorosamente-tenemos-que-reducir-el-presupuesto-en-8/2026-12-04/195502.html",
+      "fecha": "Fri, 04 Dec 2026",
+      "fechaISO": "2026-12-04T22:55:02+00:00"
+    },
+    {
+      "fuente": "Cooperativa · Economía",
+      "texto": "Kast y Poduje se reunieron en La Moneda tras críticas del ministro a la Dipres",
+      "link": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/kast-y-poduje-se-reunieron-en-la-moneda-tras-criticas-del-ministro-a-la/2026-12-04/190602.html",
+      "fecha": "Fri, 04 Dec 2026",
+      "fechaISO": "2026-12-04T22:06:02+00:00"
+    },
+    {
+      "fuente": "Cooperativa · Economía",
       "texto": "Sence ofrece más de 2.600 becas gratuitas para cursos sobre datos, automatización y ciberseguridad",
       "link": "https://www.cooperativa.cl/noticias/pais/trabajo/sence-ofrece-mas-de-2-600-becas-gratuitas-para-cursos-sobre-datos/2026-12-04/163705.html",
       "fecha": "Fri, 04 Dec 2026",
@@ -405,18 +424,18 @@
       "fechaISO": "2026-12-04T16:13:03+00:00"
     },
     {
-      "fuente": "Cooperativa · Economía",
-      "texto": "Poduje acusó a la Dipres de hacer mal su trabajo, y al director Gómez de \"no dar la cara\"",
-      "link": "https://www.cooperativa.cl/noticias/economia/presupuesto/poduje-acuso-a-la-dipres-de-hacer-mal-su-trabajo-y-al-director-gomez-de/2026-12-04/102511.html",
+      "fuente": "Diario Financiero",
+      "texto": "Kast remueve al ministro de Vivienda Iván Poduje tras críticas al director de Dipres",
+      "link": "http://www.df.cl/economia-y-politica/politica/poduje-desata-la-molestia-de-la-moneda-tras-sus-duras-criticas-al-director",
       "fecha": "Fri, 04 Dec 2026",
-      "fechaISO": "2026-12-04T13:25:11+00:00"
+      "fechaISO": "2026-12-04T23:16:41+00:00"
     },
     {
-      "fuente": "Cooperativa · Economía",
-      "texto": "Pesimista proyección OCDE: crecimiento de Chile será de -0,6%",
-      "link": "https://www.cooperativa.cl/noticias/economia/crecimiento/pesimista-proyeccion-ocde-crecimiento-de-chile-sera-de-0-6/2026-12-04/073645.html",
+      "fuente": "Diario Financiero",
+      "texto": "La nueva apuesta de Tottus en carnes: invierte $ 116 millones en laboratorio y endurece los filtros para sus proveedores",
+      "link": "http://www.df.cl/empresas/retail/la-nueva-apuesta-de-tottus-en-carnes-invierte-116-millones-en",
       "fecha": "Fri, 04 Dec 2026",
-      "fechaISO": "2026-12-04T10:36:45+00:00"
+      "fechaISO": "2026-12-04T21:33:01+00:00"
     },
     {
       "fuente": "Diario Financiero",
@@ -427,24 +446,10 @@
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "IPSA cierra a la baja en medio de jornada roja de Wall Street por grandes tecnológicas",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-mcat4",
-      "fecha": "Fri, 04 Dec 2026",
-      "fechaISO": "2026-12-04T19:54:10+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
       "texto": "El dólar cierra en alza pese a que un sorpresivo dato de empleo en EEUU quitó fuerza a la divisa a nivel global",
       "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-gg8xh",
       "fecha": "Fri, 04 Dec 2026",
       "fechaISO": "2026-12-04T19:09:44+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "texto": "Caso Rabat: diputado Manoucheri (PS) recurre al Consejo para la Transparencia por negativa de Justicia a entregar correos sobre rebajas de condenas",
-      "link": "http://www.df.cl/economia-y-politica/congreso/caso-rabat-diputado-manoucheri-ps-recurre-al-consejo-para-la",
-      "fecha": "Fri, 04 Dec 2026",
-      "fechaISO": "2026-12-04T19:30:30+00:00"
     }
   ]
 }
