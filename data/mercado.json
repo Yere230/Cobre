@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T23:42:37.140702+00:00",
+  "actualizado": "2026-12-05T02:32:30.349113+00:00",
   "macro": {
     "dolar": 1026.1,
     "uf": 41467.45,
@@ -425,31 +425,31 @@
     },
     {
       "fuente": "Diario Financiero",
+      "texto": "Entre críticas a Hacienda y preocupación por la inversión: las reacciones a la salida de Poduje",
+      "link": "http://www.df.cl/empresas/construccion/entre-criticas-a-hacienda-y-preocupacion-por-la-inversion-las-reacciones-a",
+      "fecha": "Sat, 05 Dec 2026",
+      "fechaISO": "2026-12-05T00:58:35+00:00"
+    },
+    {
+      "fuente": "Diario Financiero",
+      "texto": "Quién es Natalia Aguilar, la ingeniera que asumirá el mando de Vivienda en calidad de subrogante",
+      "link": "http://www.df.cl/empresas/construccion/quien-es-natalia-aguilar-la-ingeniera-que-asumira-el-mando-de-vivienda",
+      "fecha": "Sat, 05 Dec 2026",
+      "fechaISO": "2026-12-05T01:49:01+00:00"
+    },
+    {
+      "fuente": "Diario Financiero",
+      "texto": "Los flancos que definieron el paso de Iván Poduje por Vivienda",
+      "link": "http://www.df.cl/empresas/construccion/los-flancos-que-definieron-el-paso-de-poduje-por-vivienda",
+      "fecha": "Sat, 05 Dec 2026",
+      "fechaISO": "2026-12-05T00:11:47+00:00"
+    },
+    {
+      "fuente": "Diario Financiero",
       "texto": "Kast remueve al ministro de Vivienda Iván Poduje tras críticas al director de Dipres",
       "link": "http://www.df.cl/economia-y-politica/politica/poduje-desata-la-molestia-de-la-moneda-tras-sus-duras-criticas-al-director",
-      "fecha": "Fri, 04 Dec 2026",
-      "fechaISO": "2026-12-04T23:16:41+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "texto": "La nueva apuesta de Tottus en carnes: invierte $ 116 millones en laboratorio y endurece los filtros para sus proveedores",
-      "link": "http://www.df.cl/empresas/retail/la-nueva-apuesta-de-tottus-en-carnes-invierte-116-millones-en",
-      "fecha": "Fri, 04 Dec 2026",
-      "fechaISO": "2026-12-04T21:33:01+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "texto": "BancoEstado distingue a dos periodistas de Diario Financiero en su Premio a la Calidad Periodística 2026",
-      "link": "http://www.df.cl/economia-y-politica/pais/bancoestado-distingue-a-dos-periodistas-de-diario-financiero-en-su-premio-a",
-      "fecha": "Fri, 04 Dec 2026",
-      "fechaISO": "2026-12-04T20:52:24+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "texto": "El dólar cierra en alza pese a que un sorpresivo dato de empleo en EEUU quitó fuerza a la divisa a nivel global",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-gg8xh",
-      "fecha": "Fri, 04 Dec 2026",
-      "fechaISO": "2026-12-04T19:09:44+00:00"
+      "fecha": "Sat, 05 Dec 2026",
+      "fechaISO": "2026-12-05T01:39:43+00:00"
     }
   ]
 }
