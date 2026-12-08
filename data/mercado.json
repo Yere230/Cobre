@@ -1,221 +1,216 @@
 {
-  "actualizado": "2026-12-05T02:32:30.349113+00:00",
-  "macro": {
-    "dolar": 1026.1,
-    "uf": 41467.45,
-    "utm": 72802,
-    "cobre": 5.59
-  },
+  "actualizado": "2026-12-08T02:40:09.750051+00:00",
+  "macro": {},
   "acciones": {
     "AGUAS-A": {
-      "precio": 332.0,
-      "anterior": 325.5,
+      "precio": 325.9,
+      "anterior": 336.0,
       "alto52": 400.0,
       "bajo52": 310.11
     },
     "CHILE": {
-      "precio": 191.51,
-      "anterior": 194.0,
+      "precio": 189.6,
+      "anterior": 198.96,
       "alto52": 200.7,
       "bajo52": 155.18
     },
     "BCI": {
-      "precio": 60700.0,
-      "anterior": 62166.0,
+      "precio": 60980.0,
+      "anterior": 63778.0,
       "alto52": 68446.0,
-      "bajo52": 53670.0
+      "bajo52": 53800.0
     },
     "ITAUCL": {
-      "precio": 22940.0,
-      "anterior": 23336.0,
+      "precio": 22867.0,
+      "anterior": 23750.0,
       "alto52": 25887.0,
       "bajo52": 16610.0
     },
     "BSANTANDER": {
-      "precio": 80.5,
-      "anterior": 82.97,
+      "precio": 79.5,
+      "anterior": 83.0,
       "alto52": 84.4,
       "bajo52": 65.77
     },
     "CAP": {
-      "precio": 3440.0,
-      "anterior": 3590.0,
+      "precio": 3429.1,
+      "anterior": 3769.6,
       "alto52": 8680.0,
       "bajo52": 2977.4
     },
     "CENCOSUD": {
-      "precio": 1725.0,
-      "anterior": 1640.0,
+      "precio": 1700.0,
+      "anterior": 1729.0,
       "alto52": 3238.0,
       "bajo52": 1580.1
     },
     "CENCOMALLS": {
-      "precio": 2185.3,
-      "anterior": 2210.2,
+      "precio": 2175.0,
+      "anterior": 2140.0,
       "alto52": 2799.9,
       "bajo52": 2050.0
     },
     "COLBUN": {
-      "precio": 158.5,
-      "anterior": 154.0,
-      "alto52": 159.28,
+      "precio": 152.7,
+      "anterior": 155.3,
+      "alto52": 159.59,
       "bajo52": 123.55
     },
     "CCU": {
-      "precio": 5090.0,
-      "anterior": 5125.0,
+      "precio": 5049.2,
+      "anterior": 5099.0,
       "alto52": 6598.3,
       "bajo52": 4947.0
     },
     "VAPORES": {
-      "precio": 49.7,
-      "anterior": 47.65,
+      "precio": 49.66,
+      "anterior": 47.35,
       "alto52": 54.8,
       "bajo52": 42.0
     },
     "ANDINA-B": {
-      "precio": 4953.0,
-      "anterior": 4625.0,
-      "alto52": 5000.0,
+      "precio": 4910.0,
+      "anterior": 4780.0,
+      "alto52": 4998.3,
       "bajo52": 3834.3
     },
     "ENTEL": {
-      "precio": 5920.0,
-      "anterior": 5470.0,
+      "precio": 6017.0,
+      "anterior": 5500.0,
       "alto52": 6300.0,
       "bajo52": 3300.0
     },
     "CMPC": {
-      "precio": 959.0,
-      "anterior": 941.04,
+      "precio": 952.01,
+      "anterior": 947.01,
       "alto52": 1501.1,
       "bajo52": 874.21
     },
     "COPEC": {
-      "precio": 6771.4,
-      "anterior": 6423.4,
+      "precio": 6662.1,
+      "anterior": 6600.0,
       "alto52": 7949.0,
       "bajo52": 5702.1
     },
     "ENELAM": {
-      "precio": 80.6,
-      "anterior": 79.46,
+      "precio": 79.6,
+      "anterior": 81.89,
       "alto52": 93.39,
       "bajo52": 73.95
     },
     "ENELCHILE": {
-      "precio": 86.0,
-      "anterior": 83.0,
+      "precio": 87.0,
+      "anterior": 83.3,
       "alto52": 88.4,
       "bajo52": 67.67
     },
     "ECL": {
-      "precio": 2089.0,
-      "anterior": 2010.0,
-      "alto52": 2098.9,
+      "precio": 2130.0,
+      "anterior": 2032.0,
+      "alto52": 2139.9,
       "bajo52": 1290.0
     },
     "FALABELLA": {
-      "precio": 6681.0,
-      "anterior": 6780.0,
+      "precio": 6740.0,
+      "anterior": 6869.0,
       "alto52": 6948.5,
       "bajo52": 5237.7
     },
     "IAM": {
-      "precio": 915.47,
-      "anterior": 922.25,
+      "precio": 938.44,
+      "anterior": 895.0,
       "alto52": 1150.0,
       "bajo52": 839.0
     },
     "ILC": {
-      "precio": 26200.0,
-      "anterior": 24510.0,
-      "alto52": 26200.0,
+      "precio": 26495.0,
+      "anterior": 24774.0,
+      "alto52": 26495.0,
       "bajo52": 16150.0
     },
     "LTM": {
-      "precio": 25.1,
-      "anterior": 25.5,
+      "precio": 24.7,
+      "anterior": 26.0,
       "alto52": 30.0,
       "bajo52": 20.51
     },
     "PARAUCO": {
-      "precio": 3822.0,
-      "anterior": 3608.7,
+      "precio": 3800.0,
+      "anterior": 3805.0,
       "alto52": 4596.3,
       "bajo52": 2815.0
     },
     "MALLPLAZA": {
-      "precio": 3530.0,
-      "anterior": 3400.0,
+      "precio": 3540.1,
+      "anterior": 3510.0,
       "alto52": 4700.0,
       "bajo52": 3010.0
     },
     "QUINENCO": {
-      "precio": 4652.0,
-      "anterior": 4595.0,
+      "precio": 4660.0,
+      "anterior": 4611.0,
       "alto52": 4900.0,
       "bajo52": 3501.0
     },
     "RIPLEY": {
-      "precio": 433.05,
-      "anterior": 430.49,
+      "precio": 425.0,
+      "anterior": 433.0,
       "alto52": 472.99,
       "bajo52": 350.0
     },
     "SALFACORP": {
-      "precio": 1131.0,
-      "anterior": 1130.0,
+      "precio": 1139.0,
+      "anterior": 1170.0,
       "alto52": 1499.9,
       "bajo52": 950.0
     },
     "SMU": {
-      "precio": 102.0,
-      "anterior": 97.69,
+      "precio": 102.58,
+      "anterior": 100.0,
       "alto52": 166.5,
       "bajo52": 94.69
     },
     "SQM-B": {
-      "precio": 49900.0,
-      "anterior": 50730.0,
+      "precio": 49642.0,
+      "anterior": 49280.0,
       "alto52": 86900.0,
       "bajo52": 46527.0
     },
     "CONCHATORO": {
-      "precio": 898.0,
-      "anterior": 878.0,
+      "precio": 894.45,
+      "anterior": 888.0,
       "alto52": 1059.9,
       "bajo52": 815.0
     },
     "ANTARCHILE": {
-      "precio": 7621.6,
-      "anterior": 7292.7,
+      "precio": 7700.3,
+      "anterior": 7400.0,
       "alto52": 9000.0,
       "bajo52": 6948.1
     },
     "ALMENDRAL": {
-      "precio": 43.01,
-      "anterior": 38.43,
-      "alto52": 43.95,
+      "precio": 46.12,
+      "anterior": 39.0,
+      "alto52": 46.12,
       "bajo52": 23.29
     },
     "CAMANCHACA": {
       "precio": 105.49,
       "anterior": 101.4,
-      "alto52": 105.49,
+      "alto52": 106.0,
       "bajo52": 68.0
     },
     "ENAEX": {
-      "precio": 26000.0,
+      "precio": 25976.0,
       "anterior": 26000.0,
       "alto52": 26053.0,
       "bajo52": 22452.0
     },
     "FORUS": {
       "precio": 1479.0,
-      "anterior": 1485.0,
+      "anterior": 1486.9,
       "alto52": 2510.0,
-      "bajo52": 1463.4
+      "bajo52": 1467.0
     },
     "HITES": {
       "precio": 124.11,
@@ -224,14 +219,14 @@
       "bajo52": 105.13
     },
     "INGEVEC": {
-      "precio": 229.07,
-      "anterior": 211.61,
-      "alto52": 229.07,
+      "precio": 228.0,
+      "anterior": 218.0,
+      "alto52": 229.55,
       "bajo52": 142.5
     },
     "MASISA": {
       "precio": 5.02,
-      "anterior": 5.0,
+      "anterior": 5.37,
       "alto52": 20.04,
       "bajo52": 3.9
     },
@@ -242,26 +237,26 @@
       "bajo52": 790.05
     },
     "SOCOVESA": {
-      "precio": 155.05,
-      "anterior": 152.8,
+      "precio": 153.37,
+      "anterior": 150.0,
       "alto52": 175.0,
       "bajo52": 112.0
     },
     "SK": {
       "precio": 1541.9,
-      "anterior": 1565.0,
+      "anterior": 1541.9,
       "alto52": 1875.0,
       "bajo52": 1404.2
     },
     "SONDA": {
-      "precio": 264.99,
-      "anterior": 258.03,
+      "precio": 260.0,
+      "anterior": 260.0,
       "alto52": 374.0,
       "bajo52": 250.0
     },
     "EMBONOR-B": {
-      "precio": 1780.0,
-      "anterior": 1670.0,
+      "precio": 1800.0,
+      "anterior": 1686.8,
       "alto52": 2050.0,
       "bajo52": 1405.0
     },
@@ -272,62 +267,62 @@
       "bajo52": 1900.0
     },
     "WATTS": {
-      "precio": 613.93,
-      "anterior": 590.0,
+      "precio": 607.78,
+      "anterior": 596.0,
       "alto52": 820.0,
       "bajo52": 564.0
     },
     "TRICOT": {
-      "precio": 575.76,
+      "precio": 580.0,
       "anterior": 583.12,
       "alto52": 688.8,
       "bajo52": 513.1
     },
     "MANQUEHUE": {
-      "precio": 88.43,
-      "anterior": 83.51,
+      "precio": 88.02,
+      "anterior": 85.22,
       "alto52": 134.6,
       "bajo52": 82.84
     },
     "BLUMAR": {
       "precio": 373.0,
-      "anterior": 370.0,
-      "alto52": 378.02,
+      "anterior": 371.0,
+      "alto52": 379.0,
       "bajo52": 245.36
     },
     "INVERCAP": {
-      "precio": 1166.8,
-      "anterior": 1083.9,
+      "precio": 1179.1,
+      "anterior": 1145.9,
       "alto52": 2278.8,
       "bajo52": 1018.8
     },
     "BICE": {
-      "precio": 439.99,
-      "anterior": 429.0,
+      "precio": 439.97,
+      "anterior": 434.27,
       "alto52": 450.0,
       "bajo52": 357.2
     },
     "HABITAT": {
-      "precio": 1285.4,
-      "anterior": 1290.0,
+      "precio": 1284.5,
+      "anterior": 1277.1,
       "alto52": 1600.0,
       "bajo52": 1214.0
     },
     "CFMITNIPSA": {
-      "precio": 4981.5,
-      "anterior": 4713.3,
+      "precio": 4920.3,
+      "anterior": 4984.3,
       "alto52": 5588.4,
       "bajo52": 4672.4
     },
     "CFINRENTAS": {
-      "precio": 2101.78,
+      "precio": 2100.28,
       "anterior": 2183.56,
       "alto52": 2340.0,
-      "bajo52": 1930.0
+      "bajo52": 1935.0
     },
     "CFIBTGRCA": {
       "precio": 20980.0,
-      "anterior": 21000.02,
+      "anterior": 21508.49,
       "alto52": 27090.0,
       "bajo52": 20400.0
     },
@@ -369,6 +364,13 @@
     },
     {
       "fuente": "Cooperativa · Empresas",
+      "texto": "Tesla y SpaceX no lograron acuerdo para fusionarse",
+      "link": "https://www.cooperativa.cl/noticias/mundo/ee-uu/tesla-y-spacex-no-lograron-acuerdo-para-fusionarse/2026-12-07/210020.html",
+      "fecha": "Mon, 07 Dec 2026",
+      "fechaISO": "2026-12-08T00:00:20+00:00"
+    },
+    {
+      "fuente": "Cooperativa · Empresas",
       "texto": "Mercado Libre obtuvo licencia para operar como banco en Argentina",
       "link": "https://www.cooperativa.cl/noticias/mundo/argentina/mercado-libre-obtuvo-licencia-para-operar-como-banco-en-argentina/2026-12-02/081820.html",
       "fecha": "Wed, 02 Dec 2026",
@@ -389,67 +391,60 @@
       "fechaISO": "2026-12-02T03:17:06+00:00"
     },
     {
-      "fuente": "Cooperativa · Empresas",
-      "texto": "A los 96 años murió Warren Buffett, el \"Oráculo de Omaha\" que convirtió la paciencia en fortuna",
-      "link": "https://www.cooperativa.cl/noticias/mundo/ee-uu/economia/a-los-96-anos-murio-warren-buffett-el-oraculo-de-omaha-que-convirtio/2026-12-01/235437.html",
-      "fecha": "Tue, 01 Dec 2026",
-      "fechaISO": "2026-12-02T02:54:37+00:00"
+      "fuente": "Cooperativa · Economía",
+      "texto": "Tesla y SpaceX no lograron acuerdo para fusionarse",
+      "link": "https://www.cooperativa.cl/noticias/mundo/ee-uu/tesla-y-spacex-no-lograron-acuerdo-para-fusionarse/2026-12-07/210020.html",
+      "fecha": "Mon, 07 Dec 2026",
+      "fechaISO": "2026-12-08T00:00:20+00:00"
     },
     {
       "fuente": "Cooperativa · Economía",
-      "texto": "Rector Duoc UC: Dolorosamente, tenemos que reducir el presupuesto en 8% el próximo año",
-      "link": "https://www.cooperativa.cl/noticias/pais/educacion/rector-duoc-uc-dolorosamente-tenemos-que-reducir-el-presupuesto-en-8/2026-12-04/195502.html",
-      "fecha": "Fri, 04 Dec 2026",
-      "fechaISO": "2026-12-04T22:55:02+00:00"
+      "texto": "Diputado Tapia pidió al Gobierno más inyección en la minería, \"ya que su retorno es muy potente\"",
+      "link": "https://www.cooperativa.cl/noticias/economia/sectores-productivos/mineria/diputado-tapia-pidio-al-gobierno-mas-inyeccion-en-la-mineria-ya-que-su/2026-12-07/181837.html",
+      "fecha": "Mon, 07 Dec 2026",
+      "fechaISO": "2026-12-07T21:18:37+00:00"
     },
     {
       "fuente": "Cooperativa · Economía",
-      "texto": "Kast y Poduje se reunieron en La Moneda tras críticas del ministro a la Dipres",
-      "link": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/kast-y-poduje-se-reunieron-en-la-moneda-tras-criticas-del-ministro-a-la/2026-12-04/190602.html",
-      "fecha": "Fri, 04 Dec 2026",
-      "fechaISO": "2026-12-04T22:06:02+00:00"
+      "texto": "Cuba aprueba las \"fintech\" y amplía participación privada en el sector bancario",
+      "link": "https://www.cooperativa.cl/noticias/mundo/cuba/cuba-aprueba-las-fintech-y-amplia-participacion-privada-en-el-sector/2026-12-07/163630.html",
+      "fecha": "Mon, 07 Dec 2026",
+      "fechaISO": "2026-12-07T19:36:30+00:00"
     },
     {
       "fuente": "Cooperativa · Economía",
-      "texto": "Sence ofrece más de 2.600 becas gratuitas para cursos sobre datos, automatización y ciberseguridad",
-      "link": "https://www.cooperativa.cl/noticias/pais/trabajo/sence-ofrece-mas-de-2-600-becas-gratuitas-para-cursos-sobre-datos/2026-12-04/163705.html",
-      "fecha": "Fri, 04 Dec 2026",
-      "fechaISO": "2026-12-04T19:37:05+00:00"
-    },
-    {
-      "fuente": "Cooperativa · Economía",
-      "texto": "Alcalde de Lo Barnechea: El suministro de agua está garantizado, al menos hasta Navidad",
-      "link": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/alcalde-de-lo-barnechea-el-suministro-de-agua-esta-garantizado-al/2026-12-04/131303.html",
-      "fecha": "Fri, 04 Dec 2026",
-      "fechaISO": "2026-12-04T16:13:03+00:00"
+      "texto": "Seremi de Salud instruyó dos sumarios contra Anglo American por derrames en afluente del Mapocho",
+      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/seremi-de-salud-instruyo-dos-sumarios-contra-anglo-american-por-derrames/2026-12-07/134023.html",
+      "fecha": "Mon, 07 Dec 2026",
+      "fechaISO": "2026-12-07T16:40:23+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Entre críticas a Hacienda y preocupación por la inversión: las reacciones a la salida de Poduje",
-      "link": "http://www.df.cl/empresas/construccion/entre-criticas-a-hacienda-y-preocupacion-por-la-inversion-las-reacciones-a",
-      "fecha": "Sat, 05 Dec 2026",
-      "fechaISO": "2026-12-05T00:58:35+00:00"
+      "texto": "SMA dicta nuevas medidas urgentes a Anglo American por contingencia en Los Bronces y minera informa avances",
+      "link": "http://www.df.cl/empresas/mineria/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los",
+      "fecha": "Mon, 07 Dec 2026",
+      "fechaISO": "2026-12-07T23:37:30+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Quién es Natalia Aguilar, la ingeniera que asumirá el mando de Vivienda en calidad de subrogante",
-      "link": "http://www.df.cl/empresas/construccion/quien-es-natalia-aguilar-la-ingeniera-que-asumira-el-mando-de-vivienda",
-      "fecha": "Sat, 05 Dec 2026",
-      "fechaISO": "2026-12-05T01:49:01+00:00"
+      "texto": "El exsubsecretario Guillermo Rolando asoma como la carta de La Moneda para liderar el Minvu tras la salida de Poduje",
+      "link": "http://www.df.cl/empresas/construccion/el-exsubsecretario-guillermo-rolando-asoma-como-la-carta-de-la-moneda-para",
+      "fecha": "Mon, 07 Dec 2026",
+      "fechaISO": "2026-12-07T22:57:38+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Los flancos que definieron el paso de Iván Poduje por Vivienda",
-      "link": "http://www.df.cl/empresas/construccion/los-flancos-que-definieron-el-paso-de-poduje-por-vivienda",
-      "fecha": "Sat, 05 Dec 2026",
-      "fechaISO": "2026-12-05T00:11:47+00:00"
+      "texto": "El modelo separado de administrador de fondos que MK4 busca reconocer y los riesgos que se levantan en el mercado",
+      "link": "http://www.df.cl/mercados/fondos-de-inversion/el-modelo-separado-de-administrador-de-fondos-que-mk4-busca-reconocer-y-los",
+      "fecha": "Mon, 07 Dec 2026",
+      "fechaISO": "2026-12-07T22:35:15+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Kast remueve al ministro de Vivienda Iván Poduje tras críticas al director de Dipres",
-      "link": "http://www.df.cl/economia-y-politica/politica/poduje-desata-la-molestia-de-la-moneda-tras-sus-duras-criticas-al-director",
-      "fecha": "Sat, 05 Dec 2026",
-      "fechaISO": "2026-12-05T01:39:43+00:00"
+      "texto": "IPSA cierra en rojo en línea con un Wall Street arrastrado por Tesla, Nvidia y atento a la Fed",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/ipsa-abre-plano-mientras-tesla-arrastra-al-nasdaq-tras-romper",
+      "fecha": "Mon, 07 Dec 2026",
+      "fechaISO": "2026-12-07T21:42:53+00:00"
     }
   ]
 }
