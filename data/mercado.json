@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T06:47:50.363459+00:00",
+  "actualizado": "2026-12-08T23:49:34.682926+00:00",
   "macro": {},
   "acciones": {
     "AGUAS-A": {
@@ -204,7 +204,7 @@
       "precio": 25976.0,
       "anterior": 26000.0,
       "alto52": 26053.0,
-      "bajo52": 22452.0
+      "bajo52": 22951.0
     },
     "FORUS": {
       "precio": 1479.0,
@@ -392,6 +392,13 @@
     },
     {
       "fuente": "Cooperativa · Economía",
+      "texto": "Navidad: Economista llama a las familias a \"tener cuidado con las cuotas y pensar en marzo\"",
+      "link": "https://www.cooperativa.cl/noticias/pais/consumidores/navidad-economista-llama-a-las-familias-a-tener-cuidado-con-las-cuotas/2026-12-08/141158.html",
+      "fecha": "Tue, 08 Dec 2026",
+      "fechaISO": "2026-12-08T17:11:58+00:00"
+    },
+    {
+      "fuente": "Cooperativa · Economía",
       "texto": "Tesla y SpaceX no lograron acuerdo para fusionarse",
       "link": "https://www.cooperativa.cl/noticias/mundo/ee-uu/tesla-y-spacex-no-lograron-acuerdo-para-fusionarse/2026-12-07/210020.html",
       "fecha": "Mon, 07 Dec 2026",
@@ -412,39 +419,32 @@
       "fechaISO": "2026-12-07T19:36:30+00:00"
     },
     {
-      "fuente": "Cooperativa · Economía",
-      "texto": "Seremi de Salud instruyó dos sumarios contra Anglo American por derrames en afluente del Mapocho",
-      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/seremi-de-salud-instruyo-dos-sumarios-contra-anglo-american-por-derrames/2026-12-07/134023.html",
-      "fecha": "Mon, 07 Dec 2026",
-      "fechaISO": "2026-12-07T16:40:23+00:00"
+      "fuente": "Diario Financiero",
+      "texto": "Ferretería Yolito reordena su operación para 2027 y evalúa expandirse hacia el sur con bodegas",
+      "link": "http://www.df.cl/empresas/industria/ferreteria-yolito-reordena-su-operacion-para-2027-y-evalua-expandirse-hacia",
+      "fecha": "Tue, 08 Dec 2026",
+      "fechaISO": "2026-12-08T21:05:37+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "SMA dicta nuevas medidas urgentes a Anglo American por contingencia en Los Bronces y minera informa avances",
-      "link": "http://www.df.cl/empresas/mineria/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los",
-      "fecha": "Mon, 07 Dec 2026",
-      "fechaISO": "2026-12-07T23:37:30+00:00"
+      "texto": "Wall Street cierra al alza por repunte de sector tecnológico antes de decisión de la Fed",
+      "link": "http://www.df.cl/wall-street-cierra-al-alza-por-repunte-de-sector-tecnologico-antes-de",
+      "fecha": "Tue, 08 Dec 2026",
+      "fechaISO": "2026-12-08T21:24:21+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "El exsubsecretario Guillermo Rolando asoma como la carta de La Moneda para liderar el Minvu tras la salida de Poduje",
-      "link": "http://www.df.cl/empresas/construccion/el-exsubsecretario-guillermo-rolando-asoma-como-la-carta-de-la-moneda-para",
-      "fecha": "Mon, 07 Dec 2026",
-      "fechaISO": "2026-12-07T22:57:38+00:00"
+      "texto": "Inmobiliaria Copahue acuerda compra del Paseo San Damián: levantará edificios de viviendas y un centro comercial",
+      "link": "http://www.df.cl/empresas/construccion/inmobiliaria-copahue-acuerda-compra-del-paseo-san-damian-levantara",
+      "fecha": "Tue, 08 Dec 2026",
+      "fechaISO": "2026-12-08T20:54:06+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "El modelo separado de administrador de fondos que MK4 busca reconocer y los riesgos que se levantan en el mercado",
-      "link": "http://www.df.cl/mercados/fondos-de-inversion/el-modelo-separado-de-administrador-de-fondos-que-mk4-busca-reconocer-y-los",
+      "texto": "“El deporte es un activo único e irremplazable”: Fanatiz eleva su apuesta para diversificar la distribución de derechos de eventos deportivos",
+      "link": "http://www.df.cl/empresas/el-deporte-es-un-activo-unico-e-irremplazable-fanatiz-eleva-su-apuesta",
       "fecha": "Mon, 07 Dec 2026",
-      "fechaISO": "2026-12-07T22:35:15+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "texto": "IPSA cierra en rojo en línea con un Wall Street arrastrado por Tesla, Nvidia y atento a la Fed",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/ipsa-abre-plano-mientras-tesla-arrastra-al-nasdaq-tras-romper",
-      "fecha": "Mon, 07 Dec 2026",
-      "fechaISO": "2026-12-07T21:42:53+00:00"
+      "fechaISO": "2026-12-07T22:51:27+00:00"
     }
   ]
 }
