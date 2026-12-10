@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T06:40:32.528897+00:00",
+  "actualizado": "2026-12-10T08:55:09.942669+00:00",
   "macro": {
     "dolar": 1024.2,
     "uf": 41509.95,
@@ -425,31 +425,31 @@
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Fondo de LarrainVial alerta posible pérdida de multifamily en Texas tras no renovar su financiamiento",
-      "link": "http://www.df.cl/mercados/fondos-de-inversion/fondo-de-larrainvial-alerta-posible-perdida-de-complejo-multifamily-en",
+      "texto": "Mercado sigue apostando por una mantención en Chile, aunque no descarta una sorpresa alcista",
+      "link": "http://www.df.cl/economia-y-politica/macro/mercado-sigue-apostando-por-una-mantencion-en-chile-aunque-no-descarta-una",
       "fecha": "Thu, 10 Dec 2026",
-      "fechaISO": "2026-12-10T00:18:41+00:00"
+      "fechaISO": "2026-12-10T00:08:12+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Los Bronces: persiste preocupación por deshielos y SMA refuerza fiscalización ante nuevo sistema frontal en la RM",
-      "link": "http://www.df.cl/empresas/mineria/los-bronces-persiste-preocupacion-por-deshielos-y-sma-refuerza",
+      "texto": "Chilenos ajustan sus compras y optan por reducir consumo tanto en bienes básicos como prescindibles",
+      "link": "http://www.df.cl/economia-y-politica/macro/chilenos-ajustan-sus-compras-y-optan-por-reducir-consumo-tanto-en-bienes",
       "fecha": "Thu, 10 Dec 2026",
-      "fechaISO": "2026-12-10T00:03:27+00:00"
+      "fechaISO": "2026-12-10T00:00:57+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "BHP cierra nuevo contrato colectivo con Sindicato de Supervisores de Spence: contempla bono de más de $ 20 millones",
-      "link": "http://www.df.cl/empresas/mineria/bhp-cierra-nuevo-contrato-colectivo-con-sindicato-de-supervisores-de",
+      "texto": "Reforma tributaria PYME: gobierno pone en la mesa una posible eliminación de la renta presunta",
+      "link": "http://www.df.cl/economia-y-politica/df-tax/reforma-tributaria-pyme-gobierno-pone-en-la-mesa-una-posible-eliminacion",
       "fecha": "Wed, 09 Dec 2026",
-      "fechaISO": "2026-12-09T23:18:47+00:00"
+      "fechaISO": "2026-12-09T22:53:12+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Nvidia reduce el sueldo de Jensen Huang a US$ 1 y reconoce haber recibido citación judicial en relación con Megaspeed",
-      "link": "http://www.df.cl/empresas/telecom-tecnologia/nvidia-reduce-el-sueldo-de-jensen-huang-a-us-1-y-reconoce-haber-recibido",
+      "texto": "Ministro Quiroz se apresta a intensificar negociación por sucesión de Costa en el Central y elogia su gestión",
+      "link": "http://www.df.cl/economia-y-politica/macro/ministro-quiroz-se-apresta-a-intensificar-negociacion-por-sucesion-de-costa",
       "fecha": "Wed, 09 Dec 2026",
-      "fechaISO": "2026-12-09T22:44:36+00:00"
+      "fechaISO": "2026-12-09T22:37:45+00:00"
     }
   ]
 }
