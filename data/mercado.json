@@ -1,209 +1,209 @@
 {
-  "actualizado": "2026-12-10T08:55:09.942669+00:00",
+  "actualizado": "2026-12-11T06:15:00.169702+00:00",
   "macro": {
-    "dolar": 1024.2,
-    "uf": 41509.95,
+    "dolar": 1029.1,
+    "uf": 41517.96,
     "utm": 72802,
-    "cobre": 5.5
+    "cobre": 5.58
   },
   "acciones": {
     "AGUAS-A": {
-      "precio": 323.0,
-      "anterior": 333.0,
+      "precio": 317.0,
+      "anterior": 333.15,
       "alto52": 400.0,
       "bajo52": 310.11
     },
     "CHILE": {
-      "precio": 194.0,
-      "anterior": 194.94,
+      "precio": 190.18,
+      "anterior": 191.49,
       "alto52": 200.7,
       "bajo52": 155.18
     },
     "BCI": {
-      "precio": 62900.0,
-      "anterior": 62501.0,
+      "precio": 60450.0,
+      "anterior": 61000.0,
       "alto52": 68446.0,
       "bajo52": 53800.0
     },
     "ITAUCL": {
-      "precio": 23000.0,
-      "anterior": 23318.0,
+      "precio": 22700.0,
+      "anterior": 22895.0,
       "alto52": 25887.0,
       "bajo52": 16610.0
     },
     "BSANTANDER": {
-      "precio": 80.24,
-      "anterior": 80.92,
+      "precio": 79.37,
+      "anterior": 79.2,
       "alto52": 84.4,
       "bajo52": 65.77
     },
     "CAP": {
-      "precio": 3301.0,
-      "anterior": 3688.0,
+      "precio": 3221.1,
+      "anterior": 3530.0,
       "alto52": 8680.0,
       "bajo52": 2977.4
     },
     "CENCOSUD": {
-      "precio": 1740.0,
-      "anterior": 1748.6,
+      "precio": 1715.5,
+      "anterior": 1707.6,
       "alto52": 3238.0,
       "bajo52": 1580.1
     },
     "CENCOMALLS": {
-      "precio": 2190.0,
-      "anterior": 2160.0,
+      "precio": 2199.0,
+      "anterior": 2152.0,
       "alto52": 2799.9,
       "bajo52": 2050.0
     },
     "COLBUN": {
-      "precio": 154.0,
-      "anterior": 155.34,
+      "precio": 150.02,
+      "anterior": 158.75,
       "alto52": 159.67,
       "bajo52": 123.55
     },
     "CCU": {
-      "precio": 4970.0,
-      "anterior": 5129.8,
+      "precio": 4880.5,
+      "anterior": 5030.0,
       "alto52": 6598.3,
-      "bajo52": 4910.0
+      "bajo52": 4850.0
     },
     "VAPORES": {
-      "precio": 51.0,
-      "anterior": 48.5,
+      "precio": 49.21,
+      "anterior": 49.5,
       "alto52": 54.8,
       "bajo52": 42.0
     },
     "ANDINA-B": {
-      "precio": 4800.0,
-      "anterior": 4850.0,
+      "precio": 4735.0,
+      "anterior": 4827.3,
       "alto52": 5199.9,
       "bajo52": 3834.3
     },
     "ENTEL": {
       "precio": 5950.0,
-      "anterior": 5600.0,
+      "anterior": 5685.0,
       "alto52": 6300.0,
       "bajo52": 3300.0
     },
     "CMPC": {
-      "precio": 934.75,
+      "precio": 931.5,
       "anterior": 955.0,
       "alto52": 1501.1,
       "bajo52": 874.21
     },
     "COPEC": {
-      "precio": 6582.0,
-      "anterior": 6710.0,
+      "precio": 6480.0,
+      "anterior": 6705.7,
       "alto52": 7949.0,
       "bajo52": 5702.1
     },
     "ENELAM": {
-      "precio": 79.89,
-      "anterior": 81.4,
+      "precio": 78.75,
+      "anterior": 82.42,
       "alto52": 93.39,
       "bajo52": 73.95
     },
     "ENELCHILE": {
-      "precio": 86.45,
-      "anterior": 84.4,
+      "precio": 85.4,
+      "anterior": 85.3,
       "alto52": 88.4,
       "bajo52": 67.67
     },
     "ECL": {
-      "precio": 2130.0,
-      "anterior": 2040.0,
-      "alto52": 2170.0,
+      "precio": 2094.0,
+      "anterior": 2069.0,
+      "alto52": 2156.9,
       "bajo52": 1290.0
     },
     "FALABELLA": {
-      "precio": 6740.0,
-      "anterior": 6765.0,
+      "precio": 6690.0,
+      "anterior": 6720.0,
       "alto52": 6948.5,
       "bajo52": 5237.7
     },
     "IAM": {
-      "precio": 938.0,
-      "anterior": 917.54,
+      "precio": 919.0,
+      "anterior": 915.0,
       "alto52": 1150.0,
       "bajo52": 839.0
     },
     "ILC": {
-      "precio": 26250.0,
-      "anterior": 24986.0,
-      "alto52": 26547.0,
+      "precio": 25728.0,
+      "anterior": 24930.0,
+      "alto52": 26499.0,
       "bajo52": 16150.0
     },
     "LTM": {
-      "precio": 25.77,
-      "anterior": 25.63,
+      "precio": 25.65,
+      "anterior": 25.1,
       "alto52": 30.0,
       "bajo52": 20.51
     },
     "PARAUCO": {
-      "precio": 3750.1,
-      "anterior": 3700.1,
+      "precio": 3710.0,
+      "anterior": 3778.0,
       "alto52": 4596.3,
       "bajo52": 2815.0
     },
     "MALLPLAZA": {
-      "precio": 3649.9,
-      "anterior": 3572.8,
+      "precio": 3600.0,
+      "anterior": 3597.9,
       "alto52": 4700.0,
       "bajo52": 3010.0
     },
     "QUINENCO": {
-      "precio": 4860.0,
-      "anterior": 4650.0,
+      "precio": 4720.0,
+      "anterior": 4660.0,
       "alto52": 4900.0,
       "bajo52": 3501.0
     },
     "RIPLEY": {
-      "precio": 430.0,
-      "anterior": 434.0,
+      "precio": 428.0,
+      "anterior": 431.99,
       "alto52": 472.99,
       "bajo52": 350.0
     },
     "SALFACORP": {
-      "precio": 1140.6,
-      "anterior": 1170.0,
+      "precio": 1139.0,
+      "anterior": 1167.0,
       "alto52": 1499.9,
       "bajo52": 950.0
     },
     "SMU": {
-      "precio": 102.94,
+      "precio": 101.0,
       "anterior": 100.0,
       "alto52": 166.5,
       "bajo52": 94.69
     },
     "SQM-B": {
-      "precio": 49500.0,
-      "anterior": 49486.0,
+      "precio": 49210.0,
+      "anterior": 49690.0,
       "alto52": 86900.0,
       "bajo52": 46527.0
     },
     "CONCHATORO": {
-      "precio": 895.98,
-      "anterior": 888.0,
+      "precio": 884.88,
+      "anterior": 880.0,
       "alto52": 1059.9,
       "bajo52": 815.0
     },
     "ANTARCHILE": {
-      "precio": 7726.3,
-      "anterior": 7580.0,
+      "precio": 7653.3,
+      "anterior": 7546.0,
       "alto52": 9000.0,
       "bajo52": 6948.1
     },
     "ALMENDRAL": {
-      "precio": 45.5,
-      "anterior": 39.18,
-      "alto52": 46.12,
+      "precio": 43.0,
+      "anterior": 40.84,
+      "alto52": 46.2,
       "bajo52": 23.29
     },
     "CAMANCHACA": {
-      "precio": 104.5,
-      "anterior": 104.32,
-      "alto52": 106.0,
-      "bajo52": 68.0
+      "precio": 102.97,
+      "anterior": 105.49,
+      "alto52": 106.32,
+      "bajo52": 68.46
     },
     "ENAEX": {
       "precio": 26000.0,
@@ -219,61 +219,61 @@
     },
     "HITES": {
       "precio": 124.11,
-      "anterior": 126.0,
+      "anterior": 124.11,
       "alto52": 144.4,
       "bajo52": 105.13
     },
     "INGEVEC": {
-      "precio": 228.0,
-      "anterior": 220.41,
+      "precio": 225.28,
+      "anterior": 223.04,
       "alto52": 230.65,
-      "bajo52": 144.27
+      "bajo52": 145.0
     },
     "MASISA": {
       "precio": 4.95,
-      "anterior": 5.24,
+      "anterior": 5.13,
       "alto52": 20.04,
       "bajo52": 3.9
     },
     "PAZ": {
-      "precio": 1055.0,
-      "anterior": 1040.0,
+      "precio": 1060.0,
+      "anterior": 1045.0,
       "alto52": 1120.9,
       "bajo52": 790.05
     },
     "SOCOVESA": {
-      "precio": 154.02,
-      "anterior": 150.0,
+      "precio": 159.0,
+      "anterior": 155.0,
       "alto52": 175.0,
       "bajo52": 112.0
     },
     "SK": {
-      "precio": 1541.9,
+      "precio": 1518.1,
       "anterior": 1541.9,
       "alto52": 1875.0,
       "bajo52": 1404.2
     },
     "SONDA": {
-      "precio": 260.01,
-      "anterior": 260.0,
+      "precio": 258.99,
+      "anterior": 253.37,
       "alto52": 374.0,
       "bajo52": 250.0
     },
     "EMBONOR-B": {
-      "precio": 1767.8,
-      "anterior": 1707.3,
+      "precio": 1770.5,
+      "anterior": 1728.3,
       "alto52": 2050.0,
       "bajo52": 1405.0
     },
     "CRISTALES": {
       "precio": 1900.0,
       "anterior": 1900.0,
-      "alto52": 2790.0,
+      "alto52": 2689.5,
       "bajo52": 1900.0
     },
     "WATTS": {
-      "precio": 608.2,
-      "anterior": 595.5,
+      "precio": 602.0,
+      "anterior": 604.85,
       "alto52": 820.0,
       "bajo52": 564.0
     },
@@ -284,8 +284,8 @@
       "bajo52": 513.1
     },
     "MANQUEHUE": {
-      "precio": 87.48,
-      "anterior": 85.22,
+      "precio": 86.66,
+      "anterior": 86.15,
       "alto52": 134.6,
       "bajo52": 82.84
     },
@@ -296,44 +296,44 @@
       "bajo52": 245.36
     },
     "INVERCAP": {
-      "precio": 1183.8,
-      "anterior": 1193.3,
+      "precio": 1186.3,
+      "anterior": 1177.4,
       "alto52": 2278.8,
       "bajo52": 1018.8
     },
     "BICE": {
-      "precio": 437.03,
-      "anterior": 435.0,
+      "precio": 429.91,
+      "anterior": 440.0,
       "alto52": 450.0,
       "bajo52": 357.99
     },
     "HABITAT": {
-      "precio": 1265.0,
-      "anterior": 1288.2,
+      "precio": 1278.3,
+      "anterior": 1288.6,
       "alto52": 1600.0,
       "bajo52": 1214.0
     },
     "CFMITNIPSA": {
-      "precio": 4961.7,
-      "anterior": 4998.0,
+      "precio": 4890.7,
+      "anterior": 4931.1,
       "alto52": 5588.4,
       "bajo52": 4672.4
     },
     "CFINRENTAS": {
-      "precio": 2106.55,
+      "precio": 2064.76,
       "anterior": 2183.56,
       "alto52": 2340.0,
       "bajo52": 1935.0
     },
     "CFIBTGRCA": {
-      "precio": 20665.0,
-      "anterior": 21600.0,
+      "precio": 21000.0,
+      "anterior": 21473.0,
       "alto52": 27090.0,
       "bajo52": 20400.0
     },
     "CFIBTGRRA": {
       "precio": 7800.02,
-      "anterior": 7550.0,
+      "anterior": 7800.02,
       "alto52": 11000.0,
       "bajo52": 7100.0
     }
@@ -369,6 +369,13 @@
     },
     {
       "fuente": "Cooperativa · Empresas",
+      "texto": "Aguas Andinas: Temporal puede generar turbiedad en cauces que abastecen a Santiago",
+      "link": "https://www.cooperativa.cl/noticias/pais/tiempo/aguas-andinas-temporal-puede-generar-turbiedad-en-cauces-que-abastecen/2026-12-10/230808.html",
+      "fecha": "Thu, 10 Dec 2026",
+      "fechaISO": "2026-12-11T02:08:08+00:00"
+    },
+    {
+      "fuente": "Cooperativa · Empresas",
       "texto": "Tesla y SpaceX no lograron acuerdo para fusionarse",
       "link": "https://www.cooperativa.cl/noticias/mundo/ee-uu/tesla-y-spacex-no-lograron-acuerdo-para-fusionarse/2026-12-07/210020.html",
       "fecha": "Mon, 07 Dec 2026",
@@ -389,11 +396,18 @@
       "fechaISO": "2026-12-02T01:52:42+00:00"
     },
     {
-      "fuente": "Cooperativa · Empresas",
-      "texto": "Jensen Huang enfrentó interrogatorio de 11 horas en el Congreso de EE.UU.",
-      "link": "https://www.cooperativa.cl/noticias/mundo/ee-uu/jensen-huang-enfrento-interrogatorio-de-11-horas-en-el-congreso-de-ee-uu/2026-12-02/001706.html",
-      "fecha": "Wed, 02 Dec 2026",
-      "fechaISO": "2026-12-02T03:17:06+00:00"
+      "fuente": "Cooperativa · Economía",
+      "texto": "Aguas Andinas: Temporal puede generar turbiedad en cauces que abastecen a Santiago",
+      "link": "https://www.cooperativa.cl/noticias/pais/tiempo/aguas-andinas-temporal-puede-generar-turbiedad-en-cauces-que-abastecen/2026-12-10/230808.html",
+      "fecha": "Thu, 10 Dec 2026",
+      "fechaISO": "2026-12-11T02:08:08+00:00"
+    },
+    {
+      "fuente": "Cooperativa · Economía",
+      "texto": "Micco alertó colapso de expectativas por \"desorden\" del Gobierno",
+      "link": "https://www.cooperativa.cl/noticias/economia/crisis-financiera/micco-alerto-colapso-de-expectativas-por-desorden-del-gobierno/2026-12-10/114325.html",
+      "fecha": "Thu, 10 Dec 2026",
+      "fechaISO": "2026-12-10T14:43:25+00:00"
     },
     {
       "fuente": "Cooperativa · Economía",
@@ -410,46 +424,32 @@
       "fechaISO": "2026-12-09T20:26:40+00:00"
     },
     {
-      "fuente": "Cooperativa · Economía",
-      "texto": "Ministro Mas: Esperamos que Navidad sea el inicio de un verano que genere mayor empleo",
-      "link": "https://www.cooperativa.cl/noticias/pais/festivos/fin-de-ano/ministro-mas-esperamos-que-navidad-sea-el-inicio-de-un-verano-que/2026-12-09/140609.html",
-      "fecha": "Wed, 09 Dec 2026",
-      "fechaISO": "2026-12-09T17:06:09+00:00"
-    },
-    {
-      "fuente": "Cooperativa · Economía",
-      "texto": "Navidad 2026: gasto caerá 7% y la celebración se concentrará en el hogar",
-      "link": "https://www.cooperativa.cl/noticias/pais/consumidores/navidad-2026-gasto-caera-7-y-la-celebracion-se-concentrara-en-el-hogar/2026-12-09/091846.html",
-      "fecha": "Wed, 09 Dec 2026",
-      "fechaISO": "2026-12-09T12:18:46+00:00"
+      "fuente": "Diario Financiero",
+      "texto": "La millonaria apuesta de Jorge Yarur: Museo de la Moda de Chile compra por US$ 7,2 millones el \"vestido de la venganza\" de Lady Di",
+      "link": "http://www.df.cl/empresas/retail/la-millonaria-apuesta-de-jorge-yarur-museo-de-la-moda-de-chile-compra-por",
+      "fecha": "Fri, 11 Dec 2026",
+      "fechaISO": "2026-12-11T00:35:59+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Mercado sigue apostando por una mantención en Chile, aunque no descarta una sorpresa alcista",
-      "link": "http://www.df.cl/economia-y-politica/macro/mercado-sigue-apostando-por-una-mantencion-en-chile-aunque-no-descarta-una",
+      "texto": "Crece disputa de socios chilenos de aseguradora Continental: rol de árbitro designado agita el conflicto",
+      "link": "http://www.df.cl/mercados/seguros/crece-disputa-de-socios-chilenos-de-aseguradora-continental-rol-de-arbitro",
       "fecha": "Thu, 10 Dec 2026",
-      "fechaISO": "2026-12-10T00:08:12+00:00"
+      "fechaISO": "2026-12-10T23:27:38+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Chilenos ajustan sus compras y optan por reducir consumo tanto en bienes básicos como prescindibles",
-      "link": "http://www.df.cl/economia-y-politica/macro/chilenos-ajustan-sus-compras-y-optan-por-reducir-consumo-tanto-en-bienes",
+      "texto": "Un 2026 en recesión, un dólar sobre $ 1.000 y una tasa sin cambios destacan en las últimas proyecciones del mercado",
+      "link": "http://www.df.cl/economia-y-politica/macro/mercado-preve-que-el-banco-central-mantendra-la-tasa-clave-en-su-reunion-de",
       "fecha": "Thu, 10 Dec 2026",
-      "fechaISO": "2026-12-10T00:00:57+00:00"
+      "fechaISO": "2026-12-10T23:10:16+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Reforma tributaria PYME: gobierno pone en la mesa una posible eliminación de la renta presunta",
-      "link": "http://www.df.cl/economia-y-politica/df-tax/reforma-tributaria-pyme-gobierno-pone-en-la-mesa-una-posible-eliminacion",
-      "fecha": "Wed, 09 Dec 2026",
-      "fechaISO": "2026-12-09T22:53:12+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "texto": "Ministro Quiroz se apresta a intensificar negociación por sucesión de Costa en el Central y elogia su gestión",
-      "link": "http://www.df.cl/economia-y-politica/macro/ministro-quiroz-se-apresta-a-intensificar-negociacion-por-sucesion-de-costa",
-      "fecha": "Wed, 09 Dec 2026",
-      "fechaISO": "2026-12-09T22:37:45+00:00"
+      "texto": "Tribunal suspende juicio de la FNE contra Apple por presunto error en la notificación",
+      "link": "http://www.df.cl/empresas/industria/tdlc-suspende-juicio-de-la-fne-contra-apple-por-presunto-error-en-la",
+      "fecha": "Thu, 10 Dec 2026",
+      "fechaISO": "2026-12-10T22:54:40+00:00"
     }
   ]
 }
