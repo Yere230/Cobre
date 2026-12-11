@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T06:15:00.169702+00:00",
+  "actualizado": "2026-12-11T08:24:07.315698+00:00",
   "macro": {
     "dolar": 1029.1,
     "uf": 41517.96,
@@ -425,31 +425,31 @@
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "La millonaria apuesta de Jorge Yarur: Museo de la Moda de Chile compra por US$ 7,2 millones el \"vestido de la venganza\" de Lady Di",
-      "link": "http://www.df.cl/empresas/retail/la-millonaria-apuesta-de-jorge-yarur-museo-de-la-moda-de-chile-compra-por",
+      "texto": "Colun es distinguida como Marca Ciudadana de la década",
+      "link": "http://www.df.cl/empresas/industria/colun-es-distinguida-como-marca-ciudadana-de-la-decada",
       "fecha": "Fri, 11 Dec 2026",
-      "fechaISO": "2026-12-11T00:35:59+00:00"
+      "fechaISO": "2026-12-11T00:13:18+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Crece disputa de socios chilenos de aseguradora Continental: rol de árbitro designado agita el conflicto",
-      "link": "http://www.df.cl/mercados/seguros/crece-disputa-de-socios-chilenos-de-aseguradora-continental-rol-de-arbitro",
-      "fecha": "Thu, 10 Dec 2026",
-      "fechaISO": "2026-12-10T23:27:38+00:00"
+      "texto": "Dirección del Trabajo fija límites a visitas de empleadores para fiscalizar licencias médicas",
+      "link": "http://www.df.cl/economia-y-politica/laboral-personas/direccion-del-trabajo-fija-limites-a-visitas-de-empleadores-para-fiscalizar",
+      "fecha": "Fri, 11 Dec 2026",
+      "fechaISO": "2026-12-11T00:10:26+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Un 2026 en recesión, un dólar sobre $ 1.000 y una tasa sin cambios destacan en las últimas proyecciones del mercado",
-      "link": "http://www.df.cl/economia-y-politica/macro/mercado-preve-que-el-banco-central-mantendra-la-tasa-clave-en-su-reunion-de",
-      "fecha": "Thu, 10 Dec 2026",
-      "fechaISO": "2026-12-10T23:10:16+00:00"
+      "texto": "Más de dos horas de conversación, empleo y reactivación: los detalles del almuerzo de Kast en el CEP",
+      "link": "http://www.df.cl/economia-y-politica/pais/mas-de-dos-horas-de-conversacion-empleo-y-reactivacion-los-detalles-del",
+      "fecha": "Fri, 11 Dec 2026",
+      "fechaISO": "2026-12-11T00:06:39+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Tribunal suspende juicio de la FNE contra Apple por presunto error en la notificación",
-      "link": "http://www.df.cl/empresas/industria/tdlc-suspende-juicio-de-la-fne-contra-apple-por-presunto-error-en-la",
+      "texto": "CCS cifra en US$ 2.170 millones el costo adicional del alza de los combustibles para empresas y personas",
+      "link": "http://www.df.cl/empresas/energia/ccs-cifra-en-us-2-170-millones-el-costo-adicional-del-alza-de-los",
       "fecha": "Thu, 10 Dec 2026",
-      "fechaISO": "2026-12-10T22:54:40+00:00"
+      "fechaISO": "2026-12-10T23:30:11+00:00"
     }
   ]
 }
