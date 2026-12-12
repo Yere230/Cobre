@@ -1,153 +1,153 @@
 {
-  "actualizado": "2026-12-11T10:27:14.746869+00:00",
+  "actualizado": "2026-12-12T06:12:51.679306+00:00",
   "macro": {
     "dolar": 1029.1,
-    "uf": 41517.96,
+    "uf": 41525.97,
     "utm": 72802,
     "cobre": 5.58
   },
   "acciones": {
     "AGUAS-A": {
-      "precio": 317.0,
-      "anterior": 333.15,
+      "precio": 316.0,
+      "anterior": 336.7,
       "alto52": 400.0,
       "bajo52": 310.11
     },
     "CHILE": {
-      "precio": 190.18,
-      "anterior": 191.49,
+      "precio": 188.5,
+      "anterior": 191.45,
       "alto52": 200.7,
       "bajo52": 155.18
     },
     "BCI": {
-      "precio": 60450.0,
-      "anterior": 61000.0,
+      "precio": 59200.0,
+      "anterior": 61694.0,
       "alto52": 68446.0,
       "bajo52": 53800.0
     },
     "ITAUCL": {
-      "precio": 22700.0,
-      "anterior": 22895.0,
+      "precio": 22967.0,
+      "anterior": 23264.0,
       "alto52": 25887.0,
       "bajo52": 16610.0
     },
     "BSANTANDER": {
-      "precio": 79.37,
-      "anterior": 79.2,
+      "precio": 78.75,
+      "anterior": 79.22,
       "alto52": 84.4,
       "bajo52": 65.77
     },
     "CAP": {
-      "precio": 3221.1,
-      "anterior": 3530.0,
+      "precio": 3215.0,
+      "anterior": 3508.2,
       "alto52": 8680.0,
       "bajo52": 2977.4
     },
     "CENCOSUD": {
-      "precio": 1715.5,
-      "anterior": 1707.6,
+      "precio": 1672.0,
+      "anterior": 1744.0,
       "alto52": 3238.0,
       "bajo52": 1580.1
     },
     "CENCOMALLS": {
-      "precio": 2199.0,
-      "anterior": 2152.0,
+      "precio": 2194.0,
+      "anterior": 2185.0,
       "alto52": 2799.9,
       "bajo52": 2050.0
     },
     "COLBUN": {
-      "precio": 150.02,
-      "anterior": 158.75,
+      "precio": 149.5,
+      "anterior": 158.9,
       "alto52": 159.67,
       "bajo52": 123.55
     },
     "CCU": {
-      "precio": 4880.5,
-      "anterior": 5030.0,
+      "precio": 4835.0,
+      "anterior": 5100.0,
       "alto52": 6598.3,
-      "bajo52": 4850.0
+      "bajo52": 4830.0
     },
     "VAPORES": {
-      "precio": 49.21,
-      "anterior": 49.5,
+      "precio": 49.55,
+      "anterior": 49.31,
       "alto52": 54.8,
       "bajo52": 42.0
     },
     "ANDINA-B": {
-      "precio": 4735.0,
-      "anterior": 4827.3,
+      "precio": 4780.0,
+      "anterior": 4972.0,
       "alto52": 5199.9,
       "bajo52": 3834.3
     },
     "ENTEL": {
       "precio": 5950.0,
-      "anterior": 5685.0,
+      "anterior": 5870.0,
       "alto52": 6300.0,
       "bajo52": 3300.0
     },
     "CMPC": {
-      "precio": 931.5,
-      "anterior": 955.0,
+      "precio": 950.0,
+      "anterior": 960.0,
       "alto52": 1501.1,
       "bajo52": 874.21
     },
     "COPEC": {
       "precio": 6480.0,
-      "anterior": 6705.7,
+      "anterior": 6751.0,
       "alto52": 7949.0,
       "bajo52": 5702.1
     },
     "ENELAM": {
-      "precio": 78.75,
-      "anterior": 82.42,
+      "precio": 78.55,
+      "anterior": 82.0,
       "alto52": 93.39,
       "bajo52": 73.95
     },
     "ENELCHILE": {
-      "precio": 85.4,
-      "anterior": 85.3,
+      "precio": 85.0,
+      "anterior": 86.5,
       "alto52": 88.4,
       "bajo52": 67.67
     },
     "ECL": {
-      "precio": 2094.0,
-      "anterior": 2069.0,
-      "alto52": 2156.9,
+      "precio": 2050.0,
+      "anterior": 2075.0,
+      "alto52": 2148.9,
       "bajo52": 1290.0
     },
     "FALABELLA": {
-      "precio": 6690.0,
-      "anterior": 6720.0,
+      "precio": 6640.0,
+      "anterior": 6800.0,
       "alto52": 6948.5,
       "bajo52": 5237.7
     },
     "IAM": {
-      "precio": 919.0,
-      "anterior": 915.0,
+      "precio": 892.0,
+      "anterior": 915.1,
       "alto52": 1150.0,
       "bajo52": 839.0
     },
     "ILC": {
-      "precio": 25728.0,
-      "anterior": 24930.0,
+      "precio": 25772.0,
+      "anterior": 25300.0,
       "alto52": 26499.0,
       "bajo52": 16150.0
     },
     "LTM": {
-      "precio": 25.65,
-      "anterior": 25.1,
+      "precio": 27.34,
+      "anterior": 25.44,
       "alto52": 30.0,
       "bajo52": 20.51
     },
     "PARAUCO": {
-      "precio": 3710.0,
-      "anterior": 3778.0,
+      "precio": 3663.1,
+      "anterior": 3894.9,
       "alto52": 4596.3,
       "bajo52": 2815.0
     },
     "MALLPLAZA": {
-      "precio": 3600.0,
-      "anterior": 3597.9,
+      "precio": 3510.4,
+      "anterior": 3654.0,
       "alto52": 4700.0,
       "bajo52": 3010.0
     },
@@ -158,62 +158,62 @@
       "bajo52": 3501.0
     },
     "RIPLEY": {
-      "precio": 428.0,
-      "anterior": 431.99,
+      "precio": 428.5,
+      "anterior": 435.0,
       "alto52": 472.99,
       "bajo52": 350.0
     },
     "SALFACORP": {
-      "precio": 1139.0,
-      "anterior": 1167.0,
+      "precio": 1135.0,
+      "anterior": 1160.9,
       "alto52": 1499.9,
       "bajo52": 950.0
     },
     "SMU": {
-      "precio": 101.0,
-      "anterior": 100.0,
+      "precio": 100.2,
+      "anterior": 101.0,
       "alto52": 166.5,
       "bajo52": 94.69
     },
     "SQM-B": {
-      "precio": 49210.0,
-      "anterior": 49690.0,
+      "precio": 48802.0,
+      "anterior": 49760.0,
       "alto52": 86900.0,
       "bajo52": 46527.0
     },
     "CONCHATORO": {
-      "precio": 884.88,
-      "anterior": 880.0,
-      "alto52": 1059.9,
+      "precio": 880.0,
+      "anterior": 892.09,
+      "alto52": 1059.0,
       "bajo52": 815.0
     },
     "ANTARCHILE": {
-      "precio": 7653.3,
-      "anterior": 7546.0,
+      "precio": 7616.0,
+      "anterior": 7600.0,
       "alto52": 9000.0,
       "bajo52": 6948.1
     },
     "ALMENDRAL": {
       "precio": 43.0,
-      "anterior": 40.84,
-      "alto52": 46.2,
+      "anterior": 41.52,
+      "alto52": 46.12,
       "bajo52": 23.29
     },
     "CAMANCHACA": {
-      "precio": 102.97,
+      "precio": 102.5,
       "anterior": 105.49,
-      "alto52": 106.32,
-      "bajo52": 68.46
+      "alto52": 106.0,
+      "bajo52": 68.53
     },
     "ENAEX": {
       "precio": 26000.0,
-      "anterior": 25998.0,
+      "anterior": 26000.0,
       "alto52": 26053.0,
       "bajo52": 22951.0
     },
     "FORUS": {
       "precio": 1479.0,
-      "anterior": 1486.9,
+      "anterior": 1488.0,
       "alto52": 2510.0,
       "bajo52": 1430.0
     },
@@ -224,13 +224,13 @@
       "bajo52": 105.13
     },
     "INGEVEC": {
-      "precio": 225.28,
-      "anterior": 223.04,
+      "precio": 225.0,
+      "anterior": 226.37,
       "alto52": 230.65,
-      "bajo52": 145.0
+      "bajo52": 148.12
     },
     "MASISA": {
-      "precio": 4.95,
+      "precio": 4.86,
       "anterior": 5.13,
       "alto52": 20.04,
       "bajo52": 3.9
@@ -248,20 +248,20 @@
       "bajo52": 112.0
     },
     "SK": {
-      "precio": 1518.1,
+      "precio": 1545.9,
       "anterior": 1541.9,
       "alto52": 1875.0,
       "bajo52": 1404.2
     },
     "SONDA": {
-      "precio": 258.99,
-      "anterior": 253.37,
+      "precio": 258.0,
+      "anterior": 258.0,
       "alto52": 374.0,
       "bajo52": 250.0
     },
     "EMBONOR-B": {
-      "precio": 1770.5,
-      "anterior": 1728.3,
+      "precio": 1800.0,
+      "anterior": 1760.0,
       "alto52": 2050.0,
       "bajo52": 1405.0
     },
@@ -272,32 +272,32 @@
       "bajo52": 1900.0
     },
     "WATTS": {
-      "precio": 602.0,
-      "anterior": 604.85,
+      "precio": 600.0,
+      "anterior": 605.81,
       "alto52": 820.0,
       "bajo52": 564.0
     },
     "TRICOT": {
       "precio": 580.0,
-      "anterior": 583.12,
+      "anterior": 591.0,
       "alto52": 688.8,
       "bajo52": 513.1
     },
     "MANQUEHUE": {
-      "precio": 86.66,
-      "anterior": 86.15,
+      "precio": 85.54,
+      "anterior": 87.21,
       "alto52": 134.6,
       "bajo52": 82.84
     },
     "BLUMAR": {
-      "precio": 382.68,
+      "precio": 382.69,
       "anterior": 373.0,
       "alto52": 382.69,
       "bajo52": 245.36
     },
     "INVERCAP": {
-      "precio": 1186.3,
-      "anterior": 1177.4,
+      "precio": 1189.1,
+      "anterior": 1169.8,
       "alto52": 2278.8,
       "bajo52": 1018.8
     },
@@ -308,31 +308,31 @@
       "bajo52": 357.99
     },
     "HABITAT": {
-      "precio": 1278.3,
-      "anterior": 1288.6,
+      "precio": 1280.0,
+      "anterior": 1288.1,
       "alto52": 1600.0,
       "bajo52": 1214.0
     },
     "CFMITNIPSA": {
-      "precio": 4890.7,
-      "anterior": 4931.1,
+      "precio": 4936.9,
+      "anterior": 4978.4,
       "alto52": 5588.4,
       "bajo52": 4672.4
     },
     "CFINRENTAS": {
-      "precio": 2064.76,
+      "precio": 2027.0,
       "anterior": 2183.56,
       "alto52": 2340.0,
       "bajo52": 1935.0
     },
     "CFIBTGRCA": {
       "precio": 21000.0,
-      "anterior": 21473.0,
+      "anterior": 21178.0,
       "alto52": 27090.0,
       "bajo52": 20400.0
     },
     "CFIBTGRRA": {
-      "precio": 7800.02,
+      "precio": 7800.0,
       "anterior": 7800.02,
       "alto52": 11000.0,
       "bajo52": 7100.0
@@ -397,6 +397,13 @@
     },
     {
       "fuente": "Cooperativa · Economía",
+      "texto": "Vecinos de la cuenca del Mapocho denunciaron a Anglo American por contaminación del río",
+      "link": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/vecinos-de-la-cuenca-del-mapocho-denunciaron-a-anglo-american-por/2026-12-11/141823.html",
+      "fecha": "Fri, 11 Dec 2026",
+      "fechaISO": "2026-12-11T17:18:23+00:00"
+    },
+    {
+      "fuente": "Cooperativa · Economía",
       "texto": "Aguas Andinas: Temporal puede generar turbiedad en cauces que abastecen a Santiago",
       "link": "https://www.cooperativa.cl/noticias/pais/tiempo/aguas-andinas-temporal-puede-generar-turbiedad-en-cauces-que-abastecen/2026-12-10/230808.html",
       "fecha": "Thu, 10 Dec 2026",
@@ -417,39 +424,32 @@
       "fechaISO": "2026-12-09T20:47:37+00:00"
     },
     {
-      "fuente": "Cooperativa · Economía",
-      "texto": "Más de 1.600 emprendedores darán vida a las ferias navideñas en Talca",
-      "link": "https://www.cooperativa.cl/noticias/pais/festivos/fin-de-ano/mas-de-1-600-emprendedores-daran-vida-a-las-ferias-navidenas-en-talca/2026-12-09/172640.html",
-      "fecha": "Wed, 09 Dec 2026",
-      "fechaISO": "2026-12-09T20:26:40+00:00"
-    },
-    {
       "fuente": "Diario Financiero",
-      "texto": "Colun es distinguida como Marca Ciudadana de la década",
-      "link": "http://www.df.cl/empresas/industria/colun-es-distinguida-como-marca-ciudadana-de-la-decada",
+      "texto": "FNE abre investigación por la compra de Bizarro por parte de Live Nation",
+      "link": "http://www.df.cl/empresas/industria/fne-abre-investigacion-por-la-compra-de-bizarro-por-parte-de-live-nation",
       "fecha": "Fri, 11 Dec 2026",
-      "fechaISO": "2026-12-11T00:13:18+00:00"
+      "fechaISO": "2026-12-11T22:11:06+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Dirección del Trabajo fija límites a visitas de empleadores para fiscalizar licencias médicas",
-      "link": "http://www.df.cl/economia-y-politica/laboral-personas/direccion-del-trabajo-fija-limites-a-visitas-de-empleadores-para-fiscalizar",
+      "texto": "IPSA cierra con leve alza y recupera los 10.700 puntos gracias al impulso de Latam por el desplome de los precios energéticos",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-zxbf9",
       "fecha": "Fri, 11 Dec 2026",
-      "fechaISO": "2026-12-11T00:10:26+00:00"
+      "fechaISO": "2026-12-11T21:25:51+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Más de dos horas de conversación, empleo y reactivación: los detalles del almuerzo de Kast en el CEP",
-      "link": "http://www.df.cl/economia-y-politica/pais/mas-de-dos-horas-de-conversacion-empleo-y-reactivacion-los-detalles-del",
+      "texto": "Migración interna: datos del INE muestran que la Metropolitana pierde población, mientras regiones del sur ganan atractivo",
+      "link": "http://www.df.cl/economia-y-politica/pais/migracion-interna-datos-del-ine-muestran-que-la-metropolitana-pierde",
       "fecha": "Fri, 11 Dec 2026",
-      "fechaISO": "2026-12-11T09:48:25+00:00"
+      "fechaISO": "2026-12-11T20:39:13+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "CCS cifra en US$ 2.170 millones el costo adicional del alza de los combustibles para empresas y personas",
-      "link": "http://www.df.cl/empresas/energia/ccs-cifra-en-us-2-170-millones-el-costo-adicional-del-alza-de-los",
-      "fecha": "Thu, 10 Dec 2026",
-      "fechaISO": "2026-12-10T23:30:11+00:00"
+      "texto": "ProChile ya planifica el foco comercial para 2027: India, Europa, Asia y África entre las prioridades",
+      "link": "http://www.df.cl/economia-y-politica/comercio-exterior/prochile-ya-planifica-el-foco-comercial-para-2027-india-europa-asia-y",
+      "fecha": "Fri, 11 Dec 2026",
+      "fechaISO": "2026-12-11T19:47:23+00:00"
     }
   ]
 }
