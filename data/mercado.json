@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T06:12:51.679306+00:00",
+  "actualizado": "2026-12-12T08:38:45.836707+00:00",
   "macro": {
     "dolar": 1029.1,
     "uf": 41525.97,
@@ -425,6 +425,13 @@
     },
     {
       "fuente": "Diario Financiero",
+      "texto": "Ausentismo de funcionarios públicos cae a su menor nivel en cinco años ante mayor control de licencias médicas",
+      "link": "http://www.df.cl/economia-y-politica/macro/ausentismo-de-funcionarios-publicos-cae-a-su-menor-nivel-en-cinco-anos-ante",
+      "fecha": "Fri, 11 Dec 2026",
+      "fechaISO": "2026-12-11T23:59:30+00:00"
+    },
+    {
+      "fuente": "Diario Financiero",
       "texto": "FNE abre investigación por la compra de Bizarro por parte de Live Nation",
       "link": "http://www.df.cl/empresas/industria/fne-abre-investigacion-por-la-compra-de-bizarro-por-parte-de-live-nation",
       "fecha": "Fri, 11 Dec 2026",
@@ -443,13 +450,6 @@
       "link": "http://www.df.cl/economia-y-politica/pais/migracion-interna-datos-del-ine-muestran-que-la-metropolitana-pierde",
       "fecha": "Fri, 11 Dec 2026",
       "fechaISO": "2026-12-11T20:39:13+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "texto": "ProChile ya planifica el foco comercial para 2027: India, Europa, Asia y África entre las prioridades",
-      "link": "http://www.df.cl/economia-y-politica/comercio-exterior/prochile-ya-planifica-el-foco-comercial-para-2027-india-europa-asia-y",
-      "fecha": "Fri, 11 Dec 2026",
-      "fechaISO": "2026-12-11T19:47:23+00:00"
     }
   ]
 }
