@@ -1,140 +1,135 @@
 {
-  "actualizado": "2026-12-15T13:14:19.530787+00:00",
-  "macro": {
-    "dolar": 1030.7,
-    "uf": 41550.02,
-    "utm": 72802,
-    "cobre": 5.38
-  },
+  "actualizado": "2026-12-15T15:00:32.542948+00:00",
+  "macro": {},
   "acciones": {
     "AGUAS-A": {
-      "precio": 327.0,
+      "precio": 321.0,
       "anterior": 325.9,
       "alto52": 400.0,
       "bajo52": 310.11
     },
     "CHILE": {
-      "precio": 189.27,
+      "precio": 189.4,
       "anterior": 189.6,
       "alto52": 200.7,
       "bajo52": 155.18
     },
     "BCI": {
-      "precio": 59798.0,
+      "precio": 59502.0,
       "anterior": 60980.0,
       "alto52": 68446.0,
       "bajo52": 53800.0
     },
     "ITAUCL": {
-      "precio": 23420.0,
+      "precio": 23200.0,
       "anterior": 22867.0,
       "alto52": 25887.0,
       "bajo52": 16610.0
     },
     "BSANTANDER": {
-      "precio": 78.99,
+      "precio": 78.78,
       "anterior": 79.5,
       "alto52": 84.4,
       "bajo52": 65.77
     },
     "CAP": {
-      "precio": 3450.0,
+      "precio": 3454.7,
       "anterior": 3429.1,
       "alto52": 8680.0,
       "bajo52": 2977.4
     },
     "CENCOSUD": {
-      "precio": 1690.0,
+      "precio": 1698.6,
       "anterior": 1700.0,
       "alto52": 3238.0,
       "bajo52": 1580.1
     },
     "CENCOMALLS": {
-      "precio": 2180.0,
+      "precio": 2155.1,
       "anterior": 2175.0,
       "alto52": 2799.9,
       "bajo52": 2050.0
     },
     "COLBUN": {
-      "precio": 152.0,
+      "precio": 151.99,
       "anterior": 152.7,
       "alto52": 159.67,
       "bajo52": 123.55
     },
     "CCU": {
-      "precio": 4905.1,
+      "precio": 4925.1,
       "anterior": 5049.2,
       "alto52": 6598.3,
       "bajo52": 4835.0
     },
     "VAPORES": {
-      "precio": 50.35,
+      "precio": 49.77,
       "anterior": 49.66,
       "alto52": 54.8,
       "bajo52": 42.0
     },
     "ANDINA-B": {
-      "precio": 4969.7,
+      "precio": 4897.7,
       "anterior": 4910.0,
       "alto52": 5199.9,
       "bajo52": 3834.3
     },
     "ENTEL": {
-      "precio": 6000.0,
+      "precio": 5973.0,
       "anterior": 6017.0,
       "alto52": 6300.0,
       "bajo52": 3300.0
     },
     "CMPC": {
-      "precio": 955.5,
+      "precio": 940.0,
       "anterior": 952.01,
       "alto52": 1500.0,
       "bajo52": 874.21
     },
     "COPEC": {
-      "precio": 6400.0,
+      "precio": 6435.9,
       "anterior": 6662.1,
       "alto52": 7949.0,
       "bajo52": 5702.1
     },
     "ENELAM": {
-      "precio": 78.31,
+      "precio": 78.11,
       "anterior": 79.6,
       "alto52": 93.39,
       "bajo52": 73.95
     },
     "ENELCHILE": {
-      "precio": 84.44,
+      "precio": 84.36,
       "anterior": 87.0,
       "alto52": 88.4,
       "bajo52": 67.67
     },
     "ECL": {
-      "precio": 2270.0,
+      "precio": 2151.4,
       "anterior": 2130.0,
-      "alto52": 2270.0,
+      "alto52": 2184.0,
       "bajo52": 1290.0
     },
     "FALABELLA": {
-      "precio": 6650.0,
+      "precio": 6635.7,
       "anterior": 6740.0,
       "alto52": 6948.5,
       "bajo52": 5237.7
     },
     "IAM": {
-      "precio": 910.01,
+      "precio": 923.1,
       "anterior": 938.44,
       "alto52": 1150.0,
       "bajo52": 839.0
     },
     "ILC": {
-      "precio": 27984.0,
+      "precio": 26500.0,
       "anterior": 26495.0,
-      "alto52": 27984.0,
+      "alto52": 26780.0,
       "bajo52": 16150.0
     },
     "LTM": {
-      "precio": 26.97,
+      "precio": 27.1,
       "anterior": 24.7,
       "alto52": 30.0,
       "bajo52": 20.51
@@ -146,19 +141,19 @@
       "bajo52": 2815.0
     },
     "MALLPLAZA": {
-      "precio": 3573.7,
+      "precio": 3535.7,
       "anterior": 3540.1,
       "alto52": 4700.0,
       "bajo52": 3010.0
     },
     "QUINENCO": {
-      "precio": 4731.9,
+      "precio": 4724.9,
       "anterior": 4660.0,
       "alto52": 4900.0,
       "bajo52": 3501.0
     },
     "RIPLEY": {
-      "precio": 429.99,
+      "precio": 429.9,
       "anterior": 425.0,
       "alto52": 472.99,
       "bajo52": 350.0
@@ -170,13 +165,13 @@
       "bajo52": 950.0
     },
     "SMU": {
-      "precio": 102.29,
+      "precio": 103.18,
       "anterior": 102.58,
       "alto52": 166.5,
       "bajo52": 94.69
     },
     "SQM-B": {
-      "precio": 49311.0,
+      "precio": 49484.0,
       "anterior": 49642.0,
       "alto52": 86900.0,
       "bajo52": 46527.0
@@ -188,7 +183,7 @@
       "bajo52": 815.0
     },
     "ANTARCHILE": {
-      "precio": 7629.9,
+      "precio": 7590.4,
       "anterior": 7700.3,
       "alto52": 9000.0,
       "bajo52": 6948.1
@@ -242,13 +237,13 @@
       "bajo52": 790.05
     },
     "SOCOVESA": {
-      "precio": 159.0,
+      "precio": 160.0,
       "anterior": 153.37,
       "alto52": 175.0,
       "bajo52": 112.0
     },
     "SK": {
-      "precio": 1550.1,
+      "precio": 1543.1,
       "anterior": 1541.9,
       "alto52": 1875.0,
       "bajo52": 1404.2
@@ -284,15 +279,15 @@
       "bajo52": 513.1
     },
     "MANQUEHUE": {
-      "precio": 85.54,
+      "precio": 84.5,
       "anterior": 88.02,
       "alto52": 132.94,
       "bajo52": 82.84
     },
     "BLUMAR": {
-      "precio": 386.2,
+      "precio": 398.0,
       "anterior": 373.0,
-      "alto52": 386.2,
+      "alto52": 398.0,
       "bajo52": 255.0
     },
     "INVERCAP": {
@@ -302,25 +297,25 @@
       "bajo52": 1018.8
     },
     "BICE": {
-      "precio": 422.25,
+      "precio": 422.1,
       "anterior": 439.97,
       "alto52": 450.0,
       "bajo52": 357.99
     },
     "HABITAT": {
-      "precio": 1270.0,
+      "precio": 1280.0,
       "anterior": 1284.5,
       "alto52": 1600.0,
       "bajo52": 1214.0
     },
     "CFMITNIPSA": {
-      "precio": 4900.0,
+      "precio": 4965.7,
       "anterior": 4920.3,
       "alto52": 5588.4,
       "bajo52": 4672.4
     },
     "CFINRENTAS": {
-      "precio": 2050.0,
+      "precio": 2025.0,
       "anterior": 2183.56,
       "alto52": 2340.0,
       "bajo52": 1970.92
@@ -425,31 +420,31 @@
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Senador Juan Luis Castro cede a la presión de su bancada y renuncia a la jefatura del Comité PS-PPD-PL",
-      "link": "http://www.df.cl/economia-y-politica/congreso/senador-juan-luis-castro-cede-a-la-presion-de-su-bancada-y-renuncia-a-la",
+      "texto": "Nombramientos de jefes de servicio por Alta Dirección Pública superan el ritmo del inicio de la administración anterior",
+      "link": "http://www.df.cl/economia-y-politica/politica/nombramientos-de-jefes-de-servicio-por-alta-direccion-publica-superan-el",
       "fecha": "Tue, 15 Dec 2026",
-      "fechaISO": "2026-12-15T12:24:28+00:00"
+      "fechaISO": "2026-12-15T14:59:50+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Alianza entre Enami y Rio Tinto suma nuevo flanco: piden a Contraloría fiscalizar negociaciones del proyecto de litio Salares Altoandinos",
-      "link": "http://www.df.cl/empresas/mineria/alianza-entre-enami-y-rio-tinto-suma-nuevo-flanco-piden-a-contraloria",
-      "fecha": "Tue, 15 Dec 2026",
-      "fechaISO": "2026-12-15T12:23:12+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "texto": "Dólar abre con leve caída antes de los precios del productor de EEUU y la decisión de política del Banco Central",
+      "texto": "Dólar pierde los $ 1.030 tras la caída de los precios al productor en EEUU y previo a la decisión de política del Banco Central",
       "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-9ewbg",
       "fecha": "Tue, 15 Dec 2026",
-      "fechaISO": "2026-12-15T13:07:19+00:00"
+      "fechaISO": "2026-12-15T14:44:46+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Ciberataque a la principal plataforma de pagos electrónicos de España afecta a medio millón de tarjetas bancarias",
-      "link": "http://www.df.cl/mercados/banca-fintech/ciberataque-a-la-principal-plataforma-de-pagos-electronicos-de-espana",
+      "texto": "Chile se enfrenta a una difícil decisión sobre las tasas de interés ante la recesión y una inflación elevada",
+      "link": "http://www.df.cl/economia-y-politica/macro/chile-se-enfrenta-a-una-dificil-decision-sobre-las-tasas-de-interes-entre",
       "fecha": "Tue, 15 Dec 2026",
-      "fechaISO": "2026-12-15T11:16:06+00:00"
+      "fechaISO": "2026-12-15T14:26:43+00:00"
+    },
+    {
+      "fuente": "Diario Financiero",
+      "texto": "Bolsa chilena revierte una parte de las súbitas fuertes alzas que llegaron con su última subasta de cierre",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-yb2de",
+      "fecha": "Tue, 15 Dec 2026",
+      "fechaISO": "2026-12-15T14:56:21+00:00"
     }
   ]
 }
