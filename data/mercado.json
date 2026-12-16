@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T06:10:41.085976+00:00",
+  "actualizado": "2026-12-16T07:56:00.339343+00:00",
   "macro": {
     "dolar": 1023.9,
     "uf": 41558.04,
@@ -425,31 +425,31 @@
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Oficialismo y oposición llaman a adoptar medidas frente al desempleo tras autocrítica de Kast",
-      "link": "http://www.df.cl/economia-y-politica/congreso/oposicion-y-oficialismo-creen-que-autocritica-de-kast-no-sirve-si-no-va",
+      "texto": "Aldo Morales, subgerente de estudios de renta variable de Bice Inversiones: “Bancos y constructoras serían las principales en capturar el mejor ciclo económico de 2027”",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/aldo-morales-subgerente-de-estudios-de-renta-variable-de-bice-inversiones",
       "fecha": "Wed, 16 Dec 2026",
-      "fechaISO": "2026-12-16T00:51:01+00:00"
+      "fechaISO": "2026-12-16T00:11:24+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "MK4: indicación sobre doble autenticación para compras en internet levanta alarmas de CMF y Banco Central",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/mk4-indicacion-sobre-doble-autenticacion-para-compras-en-internet-levanta",
+      "texto": "No sería la única: mercado se abre a la opción de una nueva alza en enero",
+      "link": "http://www.df.cl/economia-y-politica/macro/no-seria-la-unica-mercado-se-abre-a-la-opcion-de-una-nueva-alza-en-enero",
       "fecha": "Wed, 16 Dec 2026",
-      "fechaISO": "2026-12-16T00:17:08+00:00"
+      "fechaISO": "2026-12-16T00:01:46+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "En penúltima reunión de Costa, Banco Central sube la tasa por primera vez en cuatro años y posterga a 2028 regreso de la inflación a la meta",
-      "link": "http://www.df.cl/economia-y-politica/macro/en-la-penultima-reunion-monetaria-de-rosanna-costa-el-banco-central-sube",
+      "texto": "Seremi de Vivienda rechaza reclamación de Clínica Alemana y deja en jaque proyecto de salud mental en Lo Barnechea",
+      "link": "http://www.df.cl/empresas/salud/seremi-de-vivienda-rechaza-reclamacion-de-clinica-alemana-y-deja-en-jaque",
       "fecha": "Tue, 15 Dec 2026",
-      "fechaISO": "2026-12-15T23:59:34+00:00"
+      "fechaISO": "2026-12-15T23:20:30+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "La inédita memoria universitaria de Andrónico Luksic Abaroa y las revelaciones de su hijo Jean-Paul",
-      "link": "http://www.df.cl/empresas/mineria/jean-paul-luksic-abre-el-album-familiar-y-revela-detalles-desconocidos-del",
-      "fecha": "Wed, 16 Dec 2026",
-      "fechaISO": "2026-12-16T00:53:06+00:00"
+      "texto": "Más de 134 mil adultos mayores han solicitado exención de contribuciones para su vivienda principal",
+      "link": "http://www.df.cl/economia-y-politica/df-tax/mas-de-134-mil-adultos-mayores-han-solicitado-exencion-de-contribuciones",
+      "fecha": "Tue, 15 Dec 2026",
+      "fechaISO": "2026-12-15T23:13:19+00:00"
     }
   ]
 }
