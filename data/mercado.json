@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T21:00:12.179336+00:00",
+  "actualizado": "2026-12-17T23:42:33.118298+00:00",
   "macro": {
     "dolar": 1009.8,
     "uf": 41566.06,
@@ -397,6 +397,13 @@
     },
     {
       "fuente": "Cooperativa · Economía",
+      "texto": "Marcel: La ciudadanía no aguanta esperar hasta que llegue el largo plazo en la economía",
+      "link": "https://www.cooperativa.cl/noticias/economia/crisis-financiera/marcel-la-ciudadania-no-aguanta-esperar-hasta-que-llegue-el-largo-plazo/2026-12-17/194822.html",
+      "fecha": "Thu, 17 Dec 2026",
+      "fechaISO": "2026-12-17T22:48:22+00:00"
+    },
+    {
+      "fuente": "Cooperativa · Economía",
       "texto": "Este fin de semana se desarrolla la primera edición de Feria Activa Empresarias",
       "link": "https://www.cooperativa.cl/noticias/economia/pymes/este-fin-de-semana-se-desarrolla-la-primera-edicion-de-feria-activa/2026-12-17/170153.html",
       "fecha": "Thu, 17 Dec 2026",
@@ -417,39 +424,32 @@
       "fechaISO": "2026-12-17T17:04:53+00:00"
     },
     {
-      "fuente": "Cooperativa · Economía",
-      "texto": "\"Todos los caminos llevan a Quiroz\": oposición culpa a Hacienda por dimisión de Rau",
-      "link": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/todos-los-caminos-llevan-a-quiroz-oposicion-culpa-a-hacienda-por/2026-12-17/133611.html",
+      "fuente": "Diario Financiero",
+      "texto": "Chile y Bolivia firman hoja de ruta para impulsar una futura interconexión eléctrica entre ambos países",
+      "link": "http://www.df.cl/empresas/energia/chile-y-bolivia-firman-hoja-de-ruta-para-impulsar-una-futura-interconexion",
       "fecha": "Thu, 17 Dec 2026",
-      "fechaISO": "2026-12-17T16:36:11+00:00"
+      "fechaISO": "2026-12-17T22:20:06+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Wall Street sube casi 3% con el liderazgo de las acciones tecnológicas antes de los resultados de Micron",
+      "texto": "Fuga de amoníaco en planta de AquaChile en Magallanes afecta a 24 trabajadores de la empresa",
+      "link": "http://www.df.cl/empresas/industria/fuga-de-amoniaco-en-planta-de-aquachile-en-magallanes-afecto-a-24",
+      "fecha": "Thu, 17 Dec 2026",
+      "fechaISO": "2026-12-17T22:10:45+00:00"
+    },
+    {
+      "fuente": "Diario Financiero",
+      "texto": "El Nasdaq sube más de 4% al cierre de la sesión por un repunte de la confianza sobre la IA antes de los resultados de Micron",
       "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-sjcov",
       "fecha": "Thu, 17 Dec 2026",
-      "fechaISO": "2026-12-17T19:32:11+00:00"
+      "fechaISO": "2026-12-17T21:15:45+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Dólar cierra a la baja por tercera sesión y el cobre sube más de 3% en medio del repunte de la confianza en torno a la IA",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-m3ecm",
+      "texto": "Nominación de Fontaine al Banco Central se aprobaría el próximo martes en el Senado con votos del oficialismo y del PPD",
+      "link": "http://www.df.cl/economia-y-politica/congreso/nominacion-de-fontaine-al-banco-central-se-aprobaria-el-proximo-martes-en",
       "fecha": "Thu, 17 Dec 2026",
-      "fechaISO": "2026-12-17T19:08:19+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "texto": "Javier Macaya (UDI): “Fontaine es la persona técnicamente más viable para defender el diseño institucional que ha sido tan importante en la estabilidad económica de Chile”",
-      "link": "http://www.df.cl/economia-y-politica/congreso/javier-macaya-udi-fontaine-es-la-persona-tecnicamente-mas-viable-para",
-      "fecha": "Thu, 17 Dec 2026",
-      "fechaISO": "2026-12-17T16:37:08+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "texto": "SMA formula cargo gravísimo contra Anglo American por contaminación del Mapocho y minera arriesga multas por US$ 13,8 millones y hasta la clausura de Los Bronces",
-      "link": "http://www.df.cl/empresas/medio-ambiente/sma-formula-cargo-gravisimo-contra-anglo-american-por-contaminacion-del",
-      "fecha": "Thu, 17 Dec 2026",
-      "fechaISO": "2026-12-17T16:37:25+00:00"
+      "fechaISO": "2026-12-17T21:36:52+00:00"
     }
   ]
 }
