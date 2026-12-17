@@ -1,195 +1,200 @@
 {
-  "actualizado": "2026-12-17T18:07:20.337152+00:00",
-  "macro": {},
+  "actualizado": "2026-12-17T21:00:12.179336+00:00",
+  "macro": {
+    "dolar": 1009.8,
+    "uf": 41566.06,
+    "utm": 72802,
+    "cobre": 5.24
+  },
   "acciones": {
     "AGUAS-A": {
-      "precio": 316.1,
+      "precio": 320.57,
       "anterior": 317.0,
       "alto52": 400.0,
       "bajo52": 310.11
     },
     "CHILE": {
-      "precio": 191.27,
+      "precio": 190.51,
       "anterior": 190.18,
       "alto52": 200.7,
       "bajo52": 155.18
     },
     "BCI": {
-      "precio": 60384.0,
+      "precio": 60910.0,
       "anterior": 60450.0,
       "alto52": 68446.0,
       "bajo52": 54075.0
     },
     "ITAUCL": {
-      "precio": 24050.0,
+      "precio": 23891.0,
       "anterior": 22700.0,
       "alto52": 25887.0,
       "bajo52": 16610.0
     },
     "BSANTANDER": {
-      "precio": 79.38,
+      "precio": 79.49,
       "anterior": 79.37,
       "alto52": 84.4,
       "bajo52": 65.77
     },
     "CAP": {
-      "precio": 3402.1,
+      "precio": 3430.0,
       "anterior": 3221.1,
       "alto52": 8680.0,
       "bajo52": 2977.4
     },
     "CENCOSUD": {
-      "precio": 1679.4,
+      "precio": 1705.0,
       "anterior": 1715.5,
       "alto52": 3238.0,
       "bajo52": 1580.1
     },
     "CENCOMALLS": {
-      "precio": 2115.0,
+      "precio": 2123.0,
       "anterior": 2199.0,
       "alto52": 2799.9,
       "bajo52": 2050.0
     },
     "COLBUN": {
-      "precio": 149.81,
+      "precio": 150.0,
       "anterior": 150.02,
       "alto52": 159.67,
       "bajo52": 123.55
     },
     "CCU": {
-      "precio": 4895.7,
+      "precio": 4915.0,
       "anterior": 4880.5,
       "alto52": 6598.3,
       "bajo52": 4825.5
     },
     "VAPORES": {
-      "precio": 48.61,
+      "precio": 47.62,
       "anterior": 49.21,
       "alto52": 54.8,
       "bajo52": 42.0
     },
     "ANDINA-B": {
-      "precio": 4809.9,
+      "precio": 4786.5,
       "anterior": 4735.0,
       "alto52": 5199.9,
       "bajo52": 3834.3
     },
     "ENTEL": {
-      "precio": 5740.1,
+      "precio": 5755.0,
       "anterior": 5950.0,
       "alto52": 6300.0,
       "bajo52": 3300.0
     },
     "CMPC": {
-      "precio": 923.1,
+      "precio": 924.0,
       "anterior": 931.5,
       "alto52": 1500.0,
       "bajo52": 874.21
     },
     "COPEC": {
-      "precio": 6305.8,
+      "precio": 6321.0,
       "anterior": 6480.0,
       "alto52": 7949.0,
       "bajo52": 5702.1
     },
     "ENELAM": {
-      "precio": 80.03,
+      "precio": 79.9,
       "anterior": 78.75,
       "alto52": 93.39,
       "bajo52": 73.95
     },
     "ENELCHILE": {
-      "precio": 85.75,
+      "precio": 86.25,
       "anterior": 85.4,
       "alto52": 89.0,
       "bajo52": 67.67
     },
     "ECL": {
-      "precio": 2130.0,
+      "precio": 2150.0,
       "anterior": 2094.0,
       "alto52": 2170.0,
       "bajo52": 1290.0
     },
     "FALABELLA": {
-      "precio": 6454.0,
+      "precio": 6401.0,
       "anterior": 6690.0,
       "alto52": 6948.5,
       "bajo52": 5237.7
     },
     "IAM": {
-      "precio": 879.53,
+      "precio": 890.0,
       "anterior": 919.0,
       "alto52": 1150.0,
       "bajo52": 839.0
     },
     "ILC": {
-      "precio": 26403.0,
+      "precio": 26454.0,
       "anterior": 25728.0,
       "alto52": 26600.0,
       "bajo52": 16175.0
     },
     "LTM": {
-      "precio": 25.4,
+      "precio": 25.63,
       "anterior": 25.65,
       "alto52": 30.0,
       "bajo52": 20.51
     },
     "PARAUCO": {
-      "precio": 3596.7,
+      "precio": 3585.1,
       "anterior": 3710.0,
       "alto52": 4596.3,
       "bajo52": 2845.0
     },
     "MALLPLAZA": {
-      "precio": 3317.6,
+      "precio": 3301.1,
       "anterior": 3600.0,
       "alto52": 4700.0,
       "bajo52": 3010.0
     },
     "QUINENCO": {
-      "precio": 4857.4,
+      "precio": 4821.6,
       "anterior": 4720.0,
       "alto52": 4937.2,
       "bajo52": 3501.0
     },
     "RIPLEY": {
-      "precio": 424.99,
+      "precio": 423.0,
       "anterior": 428.0,
       "alto52": 472.99,
       "bajo52": 350.0
     },
     "SALFACORP": {
-      "precio": 1139.0,
+      "precio": 1138.0,
       "anterior": 1139.0,
       "alto52": 1499.9,
       "bajo52": 950.0
     },
     "SMU": {
-      "precio": 108.7,
+      "precio": 110.0,
       "anterior": 101.0,
       "alto52": 166.5,
       "bajo52": 94.69
     },
     "SQM-B": {
-      "precio": 49832.0,
+      "precio": 49880.0,
       "anterior": 49210.0,
       "alto52": 86900.0,
       "bajo52": 46527.0
     },
     "CONCHATORO": {
-      "precio": 889.52,
+      "precio": 890.0,
       "anterior": 884.88,
       "alto52": 1056.0,
       "bajo52": 815.0
     },
     "ANTARCHILE": {
-      "precio": 7578.6,
+      "precio": 7559.9,
       "anterior": 7653.3,
       "alto52": 9000.0,
       "bajo52": 6948.1
     },
     "ALMENDRAL": {
-      "precio": 44.0,
+      "precio": 43.81,
       "anterior": 43.0,
       "alto52": 47.0,
       "bajo52": 23.29
@@ -207,7 +212,7 @@
       "bajo52": 22951.0
     },
     "FORUS": {
-      "precio": 1479.0,
+      "precio": 1446.4,
       "anterior": 1479.0,
       "alto52": 2510.0,
       "bajo52": 1430.0
@@ -219,7 +224,7 @@
       "bajo52": 105.13
     },
     "INGEVEC": {
-      "precio": 225.0,
+      "precio": 222.55,
       "anterior": 225.28,
       "alto52": 230.65,
       "bajo52": 156.87
@@ -237,13 +242,13 @@
       "bajo52": 790.05
     },
     "SOCOVESA": {
-      "precio": 153.13,
+      "precio": 157.6,
       "anterior": 159.0,
       "alto52": 175.0,
       "bajo52": 112.0
     },
     "SK": {
-      "precio": 1545.2,
+      "precio": 1527.5,
       "anterior": 1518.1,
       "alto52": 1875.0,
       "bajo52": 1404.2
@@ -255,7 +260,7 @@
       "bajo52": 250.0
     },
     "EMBONOR-B": {
-      "precio": 1765.0,
+      "precio": 1765.8,
       "anterior": 1770.5,
       "alto52": 2050.0,
       "bajo52": 1405.0
@@ -267,13 +272,13 @@
       "bajo52": 1900.0
     },
     "WATTS": {
-      "precio": 591.0,
+      "precio": 591.85,
       "anterior": 602.0,
       "alto52": 820.0,
       "bajo52": 564.0
     },
     "TRICOT": {
-      "precio": 580.0,
+      "precio": 579.98,
       "anterior": 580.0,
       "alto52": 688.8,
       "bajo52": 513.1
@@ -291,13 +296,13 @@
       "bajo52": 270.0
     },
     "INVERCAP": {
-      "precio": 1243.0,
+      "precio": 1223.0,
       "anterior": 1186.3,
       "alto52": 2278.8,
       "bajo52": 1018.8
     },
     "BICE": {
-      "precio": 425.0,
+      "precio": 425.01,
       "anterior": 429.91,
       "alto52": 450.0,
       "bajo52": 357.99
@@ -315,10 +320,10 @@
       "bajo52": 4672.4
     },
     "CFINRENTAS": {
-      "precio": 2000.0,
+      "precio": 1992.66,
       "anterior": 2183.56,
       "alto52": 2340.0,
-      "bajo52": 1998.0
+      "bajo52": 1989.0
     },
     "CFIBTGRCA": {
       "precio": 21050.0,
@@ -392,6 +397,13 @@
     },
     {
       "fuente": "Cooperativa · Economía",
+      "texto": "Este fin de semana se desarrolla la primera edición de Feria Activa Empresarias",
+      "link": "https://www.cooperativa.cl/noticias/economia/pymes/este-fin-de-semana-se-desarrolla-la-primera-edicion-de-feria-activa/2026-12-17/170153.html",
+      "fecha": "Thu, 17 Dec 2026",
+      "fechaISO": "2026-12-17T20:01:53+00:00"
+    },
+    {
+      "fuente": "Cooperativa · Economía",
       "texto": "Llamadas al fono emergencias bancarias han superado las expectativas",
       "link": "https://www.cooperativa.cl/noticias/economia/servicios-financieros/bancos/llamadas-al-fono-emergencias-bancarias-han-superado-las-expectativas/2026-12-17/141424.html",
       "fecha": "Thu, 17 Dec 2026",
@@ -412,11 +424,18 @@
       "fechaISO": "2026-12-17T16:36:11+00:00"
     },
     {
-      "fuente": "Cooperativa · Economía",
-      "texto": "Economistas ven \"desorden absoluto\" y falta de conducción gubernamental tras salida de Tomás Rau",
-      "link": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/economistas-ven-desorden-absoluto-y-falta-de-conduccion-gubernamental/2026-12-17/113732.html",
+      "fuente": "Diario Financiero",
+      "texto": "Wall Street sube casi 3% con el liderazgo de las acciones tecnológicas antes de los resultados de Micron",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-sjcov",
       "fecha": "Thu, 17 Dec 2026",
-      "fechaISO": "2026-12-17T14:37:32+00:00"
+      "fechaISO": "2026-12-17T19:32:11+00:00"
+    },
+    {
+      "fuente": "Diario Financiero",
+      "texto": "Dólar cierra a la baja por tercera sesión y el cobre sube más de 3% en medio del repunte de la confianza en torno a la IA",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-m3ecm",
+      "fecha": "Thu, 17 Dec 2026",
+      "fechaISO": "2026-12-17T19:08:19+00:00"
     },
     {
       "fuente": "Diario Financiero",
@@ -431,20 +450,6 @@
       "link": "http://www.df.cl/empresas/medio-ambiente/sma-formula-cargo-gravisimo-contra-anglo-american-por-contaminacion-del",
       "fecha": "Thu, 17 Dec 2026",
       "fechaISO": "2026-12-17T16:37:25+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "texto": "Dólar borra caída inicial mientras el cobre sube con fuerza en medio del repunte del apetito por riesgo internacional",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-m3ecm",
-      "fecha": "Thu, 17 Dec 2026",
-      "fechaISO": "2026-12-17T16:35:12+00:00"
-    },
-    {
-      "fuente": "Diario Financiero",
-      "texto": "José Miguel Stegmeier asume la presidencia de la SNA tras el arribo de Antonio Walker a la CPC",
-      "link": "http://www.df.cl/economia-y-politica/laboral-personas/jose-miguel-stegmeier-asume-la-presidencia-de-la-sna-tras-el-arribo-de",
-      "fecha": "Thu, 17 Dec 2026",
-      "fechaISO": "2026-12-17T15:35:42+00:00"
     }
   ]
 }
