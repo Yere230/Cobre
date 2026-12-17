@@ -1,212 +1,207 @@
 {
-  "actualizado": "2026-12-17T01:28:58.609154+00:00",
-  "macro": {
-    "dolar": 1023.9,
-    "uf": 41558.04,
-    "utm": 72802,
-    "cobre": 5.26
-  },
+  "actualizado": "2026-12-17T18:07:20.337152+00:00",
+  "macro": {},
   "acciones": {
     "AGUAS-A": {
-      "precio": 324.5,
-      "anterior": 323.0,
+      "precio": 316.1,
+      "anterior": 317.0,
       "alto52": 400.0,
       "bajo52": 310.11
     },
     "CHILE": {
-      "precio": 190.0,
-      "anterior": 194.0,
+      "precio": 191.27,
+      "anterior": 190.18,
       "alto52": 200.7,
       "bajo52": 155.18
     },
     "BCI": {
-      "precio": 58634.0,
-      "anterior": 62900.0,
+      "precio": 60384.0,
+      "anterior": 60450.0,
       "alto52": 68446.0,
-      "bajo52": 53800.0
+      "bajo52": 54075.0
     },
     "ITAUCL": {
-      "precio": 23805.0,
-      "anterior": 23000.0,
+      "precio": 24050.0,
+      "anterior": 22700.0,
       "alto52": 25887.0,
       "bajo52": 16610.0
     },
     "BSANTANDER": {
-      "precio": 77.65,
-      "anterior": 80.24,
+      "precio": 79.38,
+      "anterior": 79.37,
       "alto52": 84.4,
       "bajo52": 65.77
     },
     "CAP": {
-      "precio": 3520.0,
-      "anterior": 3301.0,
+      "precio": 3402.1,
+      "anterior": 3221.1,
       "alto52": 8680.0,
       "bajo52": 2977.4
     },
     "CENCOSUD": {
-      "precio": 1680.1,
-      "anterior": 1740.0,
+      "precio": 1679.4,
+      "anterior": 1715.5,
       "alto52": 3238.0,
       "bajo52": 1580.1
     },
     "CENCOMALLS": {
-      "precio": 2162.4,
-      "anterior": 2190.0,
+      "precio": 2115.0,
+      "anterior": 2199.0,
       "alto52": 2799.9,
       "bajo52": 2050.0
     },
     "COLBUN": {
-      "precio": 149.85,
-      "anterior": 154.0,
+      "precio": 149.81,
+      "anterior": 150.02,
       "alto52": 159.67,
       "bajo52": 123.55
     },
     "CCU": {
-      "precio": 4920.0,
-      "anterior": 4970.0,
+      "precio": 4895.7,
+      "anterior": 4880.5,
       "alto52": 6598.3,
       "bajo52": 4825.5
     },
     "VAPORES": {
-      "precio": 49.28,
-      "anterior": 51.0,
+      "precio": 48.61,
+      "anterior": 49.21,
       "alto52": 54.8,
       "bajo52": 42.0
     },
     "ANDINA-B": {
-      "precio": 4819.0,
-      "anterior": 4800.0,
+      "precio": 4809.9,
+      "anterior": 4735.0,
       "alto52": 5199.9,
       "bajo52": 3834.3
     },
     "ENTEL": {
-      "precio": 5799.0,
+      "precio": 5740.1,
       "anterior": 5950.0,
       "alto52": 6300.0,
       "bajo52": 3300.0
     },
     "CMPC": {
-      "precio": 923.0,
-      "anterior": 934.75,
+      "precio": 923.1,
+      "anterior": 931.5,
       "alto52": 1500.0,
       "bajo52": 874.21
     },
     "COPEC": {
-      "precio": 6375.0,
-      "anterior": 6582.0,
+      "precio": 6305.8,
+      "anterior": 6480.0,
       "alto52": 7949.0,
       "bajo52": 5702.1
     },
     "ENELAM": {
-      "precio": 79.5,
-      "anterior": 79.89,
+      "precio": 80.03,
+      "anterior": 78.75,
       "alto52": 93.39,
       "bajo52": 73.95
     },
     "ENELCHILE": {
-      "precio": 85.0,
-      "anterior": 86.45,
+      "precio": 85.75,
+      "anterior": 85.4,
       "alto52": 89.0,
       "bajo52": 67.67
     },
     "ECL": {
-      "precio": 2150.0,
-      "anterior": 2130.0,
-      "alto52": 2195.0,
+      "precio": 2130.0,
+      "anterior": 2094.0,
+      "alto52": 2170.0,
       "bajo52": 1290.0
     },
     "FALABELLA": {
-      "precio": 6460.0,
-      "anterior": 6740.0,
+      "precio": 6454.0,
+      "anterior": 6690.0,
       "alto52": 6948.5,
       "bajo52": 5237.7
     },
     "IAM": {
-      "precio": 900.61,
-      "anterior": 938.0,
+      "precio": 879.53,
+      "anterior": 919.0,
       "alto52": 1150.0,
       "bajo52": 839.0
     },
     "ILC": {
-      "precio": 26250.0,
-      "anterior": 26250.0,
-      "alto52": 26610.0,
-      "bajo52": 16150.0
+      "precio": 26403.0,
+      "anterior": 25728.0,
+      "alto52": 26600.0,
+      "bajo52": 16175.0
     },
     "LTM": {
-      "precio": 26.1,
-      "anterior": 25.77,
+      "precio": 25.4,
+      "anterior": 25.65,
       "alto52": 30.0,
       "bajo52": 20.51
     },
     "PARAUCO": {
-      "precio": 3620.0,
-      "anterior": 3750.1,
+      "precio": 3596.7,
+      "anterior": 3710.0,
       "alto52": 4596.3,
-      "bajo52": 2815.0
+      "bajo52": 2845.0
     },
     "MALLPLAZA": {
-      "precio": 3401.1,
-      "anterior": 3649.9,
+      "precio": 3317.6,
+      "anterior": 3600.0,
       "alto52": 4700.0,
       "bajo52": 3010.0
     },
     "QUINENCO": {
-      "precio": 4900.0,
-      "anterior": 4860.0,
-      "alto52": 4918.2,
+      "precio": 4857.4,
+      "anterior": 4720.0,
+      "alto52": 4937.2,
       "bajo52": 3501.0
     },
     "RIPLEY": {
-      "precio": 429.39,
-      "anterior": 430.0,
+      "precio": 424.99,
+      "anterior": 428.0,
       "alto52": 472.99,
       "bajo52": 350.0
     },
     "SALFACORP": {
-      "precio": 1121.0,
-      "anterior": 1140.6,
+      "precio": 1139.0,
+      "anterior": 1139.0,
       "alto52": 1499.9,
       "bajo52": 950.0
     },
     "SMU": {
-      "precio": 106.0,
-      "anterior": 102.94,
+      "precio": 108.7,
+      "anterior": 101.0,
       "alto52": 166.5,
       "bajo52": 94.69
     },
     "SQM-B": {
-      "precio": 49200.0,
-      "anterior": 49500.0,
+      "precio": 49832.0,
+      "anterior": 49210.0,
       "alto52": 86900.0,
       "bajo52": 46527.0
     },
     "CONCHATORO": {
-      "precio": 892.5,
-      "anterior": 895.98,
+      "precio": 889.52,
+      "anterior": 884.88,
       "alto52": 1056.0,
       "bajo52": 815.0
     },
     "ANTARCHILE": {
-      "precio": 7597.5,
-      "anterior": 7726.3,
+      "precio": 7578.6,
+      "anterior": 7653.3,
       "alto52": 9000.0,
       "bajo52": 6948.1
     },
     "ALMENDRAL": {
-      "precio": 43.0,
-      "anterior": 45.5,
+      "precio": 44.0,
+      "anterior": 43.0,
       "alto52": 47.0,
       "bajo52": 23.29
     },
     "CAMANCHACA": {
-      "precio": 101.03,
-      "anterior": 104.5,
+      "precio": 102.5,
+      "anterior": 102.97,
       "alto52": 107.54,
       "bajo52": 72.11
     },
     "ENAEX": {
-      "precio": 26000.0,
+      "precio": 25900.0,
       "anterior": 26000.0,
       "alto52": 26053.0,
       "bajo52": 22951.0
@@ -218,16 +213,16 @@
       "bajo52": 1430.0
     },
     "HITES": {
-      "precio": 122.0,
+      "precio": 123.0,
       "anterior": 124.11,
       "alto52": 140.88,
       "bajo52": 105.13
     },
     "INGEVEC": {
-      "precio": 222.55,
-      "anterior": 228.0,
+      "precio": 225.0,
+      "anterior": 225.28,
       "alto52": 230.65,
-      "bajo52": 155.45
+      "bajo52": 156.87
     },
     "MASISA": {
       "precio": 4.86,
@@ -237,31 +232,31 @@
     },
     "PAZ": {
       "precio": 1060.0,
-      "anterior": 1055.0,
+      "anterior": 1060.0,
       "alto52": 1120.9,
       "bajo52": 790.05
     },
     "SOCOVESA": {
-      "precio": 157.55,
-      "anterior": 154.02,
+      "precio": 153.13,
+      "anterior": 159.0,
       "alto52": 175.0,
       "bajo52": 112.0
     },
     "SK": {
-      "precio": 1542.6,
-      "anterior": 1541.9,
+      "precio": 1545.2,
+      "anterior": 1518.1,
       "alto52": 1875.0,
       "bajo52": 1404.2
     },
     "SONDA": {
-      "precio": 250.53,
-      "anterior": 260.01,
-      "alto52": 358.0,
-      "bajo52": 248.0
+      "precio": 250.0,
+      "anterior": 258.99,
+      "alto52": 356.0,
+      "bajo52": 250.0
     },
     "EMBONOR-B": {
-      "precio": 1800.0,
-      "anterior": 1767.8,
+      "precio": 1765.0,
+      "anterior": 1770.5,
       "alto52": 2050.0,
       "bajo52": 1405.0
     },
@@ -272,8 +267,8 @@
       "bajo52": 1900.0
     },
     "WATTS": {
-      "precio": 598.0,
-      "anterior": 608.2,
+      "precio": 591.0,
+      "anterior": 602.0,
       "alto52": 820.0,
       "bajo52": 564.0
     },
@@ -285,7 +280,7 @@
     },
     "MANQUEHUE": {
       "precio": 83.36,
-      "anterior": 87.48,
+      "anterior": 86.66,
       "alto52": 132.94,
       "bajo52": 82.84
     },
@@ -293,46 +288,46 @@
       "precio": 402.0,
       "anterior": 382.68,
       "alto52": 402.0,
-      "bajo52": 263.0
+      "bajo52": 270.0
     },
     "INVERCAP": {
-      "precio": 1241.1,
-      "anterior": 1183.8,
+      "precio": 1243.0,
+      "anterior": 1186.3,
       "alto52": 2278.8,
       "bajo52": 1018.8
     },
     "BICE": {
-      "precio": 419.86,
-      "anterior": 437.03,
+      "precio": 425.0,
+      "anterior": 429.91,
       "alto52": 450.0,
       "bajo52": 357.99
     },
     "HABITAT": {
-      "precio": 1286.0,
-      "anterior": 1265.0,
+      "precio": 1275.0,
+      "anterior": 1278.3,
       "alto52": 1600.0,
       "bajo52": 1214.0
     },
     "CFMITNIPSA": {
       "precio": 4880.0,
-      "anterior": 4920.3,
+      "anterior": 4890.7,
       "alto52": 5588.4,
       "bajo52": 4672.4
     },
     "CFINRENTAS": {
-      "precio": 2021.91,
+      "precio": 2000.0,
       "anterior": 2183.56,
       "alto52": 2340.0,
-      "bajo52": 1981.6
+      "bajo52": 1998.0
     },
     "CFIBTGRCA": {
-      "precio": 20900.0,
-      "anterior": 20665.0,
+      "precio": 21050.0,
+      "anterior": 21000.0,
       "alto52": 27090.0,
       "bajo52": 20400.0
     },
     "CFIBTGRRA": {
-      "precio": 7800.02,
+      "precio": 7950.0,
       "anterior": 7800.02,
       "alto52": 11000.0,
       "bajo52": 7100.0
@@ -369,6 +364,13 @@
     },
     {
       "fuente": "Cooperativa · Empresas",
+      "texto": "Antonio Walker confirmado como nuevo presidente de la CPC",
+      "link": "https://www.cooperativa.cl/noticias/economia/empresas/antonio-walker-confirmado-como-nuevo-presidente-de-la-cpc/2026-12-17/111304.html",
+      "fecha": "Thu, 17 Dec 2026",
+      "fechaISO": "2026-12-17T14:13:04+00:00"
+    },
+    {
+      "fuente": "Cooperativa · Empresas",
       "texto": "Por \"peligro para la seguridad pública\", cuatro estados de EE.UU. demandan a gigantes de la IA",
       "link": "https://www.cooperativa.cl/noticias/mundo/ee-uu/por-peligro-para-la-seguridad-publica-cuatro-estados-de-ee-uu/2026-12-16/114917.html",
       "fecha": "Wed, 16 Dec 2026",
@@ -389,67 +391,60 @@
       "fechaISO": "2026-12-11T02:08:08+00:00"
     },
     {
-      "fuente": "Cooperativa · Empresas",
-      "texto": "Tesla y SpaceX no lograron acuerdo para fusionarse",
-      "link": "https://www.cooperativa.cl/noticias/mundo/ee-uu/tesla-y-spacex-no-lograron-acuerdo-para-fusionarse/2026-12-07/210020.html",
-      "fecha": "Mon, 07 Dec 2026",
-      "fechaISO": "2026-12-08T00:00:20+00:00"
+      "fuente": "Cooperativa · Economía",
+      "texto": "Llamadas al fono emergencias bancarias han superado las expectativas",
+      "link": "https://www.cooperativa.cl/noticias/economia/servicios-financieros/bancos/llamadas-al-fono-emergencias-bancarias-han-superado-las-expectativas/2026-12-17/141424.html",
+      "fecha": "Thu, 17 Dec 2026",
+      "fechaISO": "2026-12-17T17:14:24+00:00"
     },
     {
       "fuente": "Cooperativa · Economía",
-      "texto": "Corfo proyecta 700 millones de dólares para escalar negocios chilenos",
-      "link": "https://www.cooperativa.cl/noticias/economia/pymes/corfo-proyecta-700-millones-de-dolares-para-escalar-negocios-chilenos/2026-12-16/171801.html",
-      "fecha": "Wed, 16 Dec 2026",
-      "fechaISO": "2026-12-16T20:18:01+00:00"
+      "texto": "Los Bronces: SMA formuló tres cargos contra Anglo American y lleva el caso a Fiscalía",
+      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/los-bronces-sma-formulo-tres-cargos-contra-anglo-american-y-lleva-el/2026-12-17/140453.html",
+      "fecha": "Thu, 17 Dec 2026",
+      "fechaISO": "2026-12-17T17:04:53+00:00"
     },
     {
       "fuente": "Cooperativa · Economía",
-      "texto": "Codina: SMA revelará este jueves los cargos contra Anglo American por derrame en el Mapocho",
-      "link": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/codina-sma-revelara-este-jueves-los-cargos-contra-anglo-american-por/2026-12-16/155905.html",
-      "fecha": "Wed, 16 Dec 2026",
-      "fechaISO": "2026-12-16T18:59:05+00:00"
+      "texto": "\"Todos los caminos llevan a Quiroz\": oposición culpa a Hacienda por dimisión de Rau",
+      "link": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/todos-los-caminos-llevan-a-quiroz-oposicion-culpa-a-hacienda-por/2026-12-17/133611.html",
+      "fecha": "Thu, 17 Dec 2026",
+      "fechaISO": "2026-12-17T16:36:11+00:00"
     },
     {
       "fuente": "Cooperativa · Economía",
-      "texto": "Gobierno propuso a Juan Andrés Fontaine como nuevo consejero del Banco Central",
-      "link": "https://www.cooperativa.cl/noticias/economia/banco-central/gobierno-propuso-a-juan-andres-fontaine-como-nuevo-consejero-del-banco/2026-12-16/155805.html",
-      "fecha": "Wed, 16 Dec 2026",
-      "fechaISO": "2026-12-16T18:58:05+00:00"
-    },
-    {
-      "fuente": "Cooperativa · Economía",
-      "texto": "Por \"peligro para la seguridad pública\", cuatro estados de EE.UU. demandan a gigantes de la IA",
-      "link": "https://www.cooperativa.cl/noticias/mundo/ee-uu/por-peligro-para-la-seguridad-publica-cuatro-estados-de-ee-uu/2026-12-16/114917.html",
-      "fecha": "Wed, 16 Dec 2026",
-      "fechaISO": "2026-12-16T14:49:17+00:00"
+      "texto": "Economistas ven \"desorden absoluto\" y falta de conducción gubernamental tras salida de Tomás Rau",
+      "link": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/economistas-ven-desorden-absoluto-y-falta-de-conduccion-gubernamental/2026-12-17/113732.html",
+      "fecha": "Thu, 17 Dec 2026",
+      "fechaISO": "2026-12-17T14:37:32+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Reajuste salarial del sector público avanza en el Senado, pero con rechazo al IFE laboral",
-      "link": "http://www.df.cl/economia-y-politica/laboral-personas/reajuste-salarial-del-sector-publicoavanza-en-el-senado-pero-con-rechazo",
+      "texto": "Javier Macaya (UDI): “Fontaine es la persona técnicamente más viable para defender el diseño institucional que ha sido tan importante en la estabilidad económica de Chile”",
+      "link": "http://www.df.cl/economia-y-politica/congreso/javier-macaya-udi-fontaine-es-la-persona-tecnicamente-mas-viable-para",
       "fecha": "Thu, 17 Dec 2026",
-      "fechaISO": "2026-12-17T00:59:57+00:00"
+      "fechaISO": "2026-12-17T16:37:08+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Kast refuerza plan Chile Despega en medio de inminente salida del gabinete del ministro Tomás Rau",
-      "link": "http://www.df.cl/economia-y-politica/politica/kast-anuncia-refuerzo-de-plan-chile-despega-con-foco-en-destrabar-100",
+      "texto": "SMA formula cargo gravísimo contra Anglo American por contaminación del Mapocho y minera arriesga multas por US$ 13,8 millones y hasta la clausura de Los Bronces",
+      "link": "http://www.df.cl/empresas/medio-ambiente/sma-formula-cargo-gravisimo-contra-anglo-american-por-contaminacion-del",
       "fecha": "Thu, 17 Dec 2026",
-      "fechaISO": "2026-12-17T00:28:18+00:00"
+      "fechaISO": "2026-12-17T16:37:25+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Costa agradece a Bachelet y Piñera al despedirse y destaca el aporte de las mujeres",
-      "link": "http://www.df.cl/economia-y-politica/macro/el-mensaje-de-despedida-de-costa-en-su-ultimo-ipom-el-trabajo-del-banco",
+      "texto": "Dólar borra caída inicial mientras el cobre sube con fuerza en medio del repunte del apetito por riesgo internacional",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-m3ecm",
       "fecha": "Thu, 17 Dec 2026",
-      "fechaISO": "2026-12-17T00:14:03+00:00"
+      "fechaISO": "2026-12-17T16:35:12+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Dólar aparece como riesgo inflacionario, con la mitad de la canasta del IPC expuesta a sus variaciones",
-      "link": "http://www.df.cl/economia-y-politica/macro/alza-del-dolar-y-precio-del-petroleo-los-principales-riesgos",
+      "texto": "José Miguel Stegmeier asume la presidencia de la SNA tras el arribo de Antonio Walker a la CPC",
+      "link": "http://www.df.cl/economia-y-politica/laboral-personas/jose-miguel-stegmeier-asume-la-presidencia-de-la-sna-tras-el-arribo-de",
       "fecha": "Thu, 17 Dec 2026",
-      "fechaISO": "2026-12-17T00:11:18+00:00"
+      "fechaISO": "2026-12-17T15:35:42+00:00"
     }
   ]
 }
