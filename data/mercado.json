@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T23:22:17.329906+00:00",
+  "actualizado": "2026-12-17T01:28:58.609154+00:00",
   "macro": {
     "dolar": 1023.9,
     "uf": 41558.04,
@@ -425,31 +425,31 @@
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Paso atrás para AST SpaceMobile: Gobierno invalida su concesión en Chile por error de tramitación",
-      "link": "http://www.df.cl/empresas/industria/paso-atras-para-ast-spacemobile-gobierno-invalida-su-concesion-en-chile",
-      "fecha": "Wed, 16 Dec 2026",
-      "fechaISO": "2026-12-16T23:08:38+00:00"
+      "texto": "Reajuste salarial del sector público avanza en el Senado, pero con rechazo al IFE laboral",
+      "link": "http://www.df.cl/economia-y-politica/laboral-personas/reajuste-salarial-del-sector-publicoavanza-en-el-senado-pero-con-rechazo",
+      "fecha": "Thu, 17 Dec 2026",
+      "fechaISO": "2026-12-17T00:59:57+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Corte anula absolución de Longueira y Contesse en caso SQM y ordena nuevo juicio",
-      "link": "http://www.df.cl/empresas/actualidad/corte-anula-absolucion-de-longueira-y-contesse-en-caso-sqm-y-ordena-nuevo",
-      "fecha": "Wed, 16 Dec 2026",
-      "fechaISO": "2026-12-16T22:41:25+00:00"
+      "texto": "Kast refuerza plan Chile Despega en medio de inminente salida del gabinete del ministro Tomás Rau",
+      "link": "http://www.df.cl/economia-y-politica/politica/kast-anuncia-refuerzo-de-plan-chile-despega-con-foco-en-destrabar-100",
+      "fecha": "Thu, 17 Dec 2026",
+      "fechaISO": "2026-12-17T00:28:18+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Economistas respaldan alza de la TPM ante presiones inflacionarias, pero advierten sobre limitado margen para reactivar la economía",
-      "link": "http://www.df.cl/economia-y-politica/macro/economistas-respaldan-alza-de-la-tpm-ante-presiones-inflacionarias-pero",
-      "fecha": "Wed, 16 Dec 2026",
-      "fechaISO": "2026-12-16T22:26:13+00:00"
+      "texto": "Costa agradece a Bachelet y Piñera al despedirse y destaca el aporte de las mujeres",
+      "link": "http://www.df.cl/economia-y-politica/macro/el-mensaje-de-despedida-de-costa-en-su-ultimo-ipom-el-trabajo-del-banco",
+      "fecha": "Thu, 17 Dec 2026",
+      "fechaISO": "2026-12-17T00:14:03+00:00"
     },
     {
       "fuente": "Diario Financiero",
-      "texto": "Licitación de afiliados: Salvador Valdés asegura que AFP UNO tiene las mejores condiciones para competir en la subasta",
-      "link": "http://www.df.cl/mercados/pensiones/licitacion-de-afiliados-salvador-valdes-asegura-que-afp-uno-tiene-las",
-      "fecha": "Wed, 16 Dec 2026",
-      "fechaISO": "2026-12-16T22:31:05+00:00"
+      "texto": "Dólar aparece como riesgo inflacionario, con la mitad de la canasta del IPC expuesta a sus variaciones",
+      "link": "http://www.df.cl/economia-y-politica/macro/alza-del-dolar-y-precio-del-petroleo-los-principales-riesgos",
+      "fecha": "Thu, 17 Dec 2026",
+      "fechaISO": "2026-12-17T00:11:18+00:00"
     }
   ]
 }
